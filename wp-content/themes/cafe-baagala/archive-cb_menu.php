@@ -11,7 +11,7 @@ cb_t_phero( 'תפריטים לאירוע', 'נתאים עבורכם תפריט �
 <section class="band" style="padding-bottom:0"><div class="wrap sec-h" style="margin:0;align-items:center">
 	<div class="chips">
 		<?php foreach ( array( '' => 'הכל', 'biz' => 'לעסקים', 'family' => 'לאירועים משפחתיים' ) as $k => $label ) : ?>
-			<a class="chip<?php echo $for === $k ? ' on' : ''; ?>" href="<?php echo esc_url( add_query_arg( array( 'for' => $k ?: false, 'guests' => $guests ), $base ) ); ?>"><?php echo esc_html( $label ); ?></a>
+			<a class="chip<?php echo $for === $k ? ' on' : ''; ?>" data-keep-guests href="<?php echo esc_url( add_query_arg( array( 'for' => $k ?: false, 'guests' => $guests ), $base ) ); ?>"><?php echo esc_html( $label ); ?></a>
 		<?php endforeach; ?>
 	</div>
 	<form method="get" action="<?php echo esc_url( $base ); ?>" class="guests">
@@ -19,7 +19,6 @@ cb_t_phero( 'תפריטים לאירוע', 'נתאים עבורכם תפריט �
 		<div class="fld"><label for="mG">מספר אורחים</label>
 			<div class="step"><button type="button" data-step-for="mG" data-d="5" aria-label="עוד 5">+</button><input id="mG" name="guests" type="number" min="1" inputmode="numeric" value="<?php echo esc_attr( $guests ); ?>"><button type="button" data-step-for="mG" data-d="-5" aria-label="פחות 5">−</button></div>
 		</div>
-		<button class="btn ghost" type="submit">עדכון מחירים</button>
 	</form>
 </div></section>
 <section class="band"><div class="wrap cards c3">
@@ -29,15 +28,15 @@ cb_t_phero( 'תפריטים לאירוע', 'נתאים עבורכם תפריט �
 		$menu = cb_menu( get_post() );
 		$img  = cb_menu_image_urls( $menu )[0];
 		?>
-		<a class="pk" href="<?php echo esc_url( add_query_arg( 'guests', $guests, $menu['url'] ) ); ?>">
+		<a class="pk" data-keep-guests href="<?php echo esc_url( add_query_arg( 'guests', $guests, $menu['url'] ) ); ?>">
 			<?php echo cb_t_ph( $img, $menu['title'], 'calc' === $menu['type'] ? 'studio' : 'missing' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 			<div class="pk-b">
 				<h3><?php echo esc_html( $menu['title'] ); ?></h3>
 				<p class="d"><?php echo esc_html( $menu['description'] ); ?></p>
 				<p class="mut sm"><?php echo esc_html( $menu['tagline'] ); ?> · מינימום <?php echo esc_html( $menu['min_guests'] ); ?> אורחים</p>
-				<div class="price">
+				<div class="price"<?php echo 'calc' === $menu['type'] ? ' data-menu-price="' . esc_attr( $menu['id'] ) . '"' : ''; ?>>
 					<?php if ( 'calc' === $menu['type'] ) : $pr = cb_t_menu_price( $menu, $guests ); ?>
-						<b><?php echo esc_html( cb_money( $pr['pp'] ) ); ?></b><span class="mut">לאורח · <?php echo esc_html( cb_money( $pr['total'] ) ); ?> ל-<?php echo esc_html( $pr['guests'] ); ?></span>
+						<b data-p="pp"><?php echo esc_html( cb_money( $pr['pp'] ) ); ?></b><span class="mut">לאורח · <span data-p="total"><?php echo esc_html( cb_money( $pr['total'] ) ); ?></span> ל-<span data-p="guests"><?php echo esc_html( $pr['guests'] ); ?></span></span>
 					<?php else : ?>
 						<b>הצעת מחיר אישית</b><span class="mut">בוחרים מנות ונחזור אליכם</span>
 					<?php endif; ?>

@@ -33,13 +33,15 @@ if ( 'calc' === $menu['type'] ) :
 	$a    = $data ? $data['adults'] : max( $menu['min_guests'], $guests ?: 30 );
 	$k    = $data ? $data['kids'] : 0;
 	$sw   = $data ? $data['swaps'] : array();
-	$calc = cb_menu_calculate( $menu, $a, $k, $sw );
+	$ov   = $data ? ( $data['qty'] ?? array() ) : array();
+	$calc = cb_menu_calculate( $menu, $a, $k, $sw, $ov );
 	?>
 	<form id="cb-menu-form" method="post" class="band has-bar"><div class="pd-main">
 		<?php wp_nonce_field( 'cb_add_menu', 'cb_nonce' ); ?>
 		<input type="hidden" name="cb_menu_id" value="<?php echo esc_attr( $menu['id'] ); ?>">
 		<?php if ( $data ) : ?><input type="hidden" name="cb_replace" value="<?php echo esc_attr( $edit ); ?>"><?php endif; ?>
 		<?php foreach ( $sw as $i => $pid ) : ?><input type="hidden" name="cb_swap[<?php echo esc_attr( $i ); ?>]" value="<?php echo esc_attr( $pid ); ?>"><?php endforeach; ?>
+		<?php foreach ( $calc['rows'] as $r ) : if ( $r['changed'] ) : ?><input type="hidden" name="cb_qty[<?php echo esc_attr( $r['index'] ); ?>]" value="<?php echo esc_attr( $r['qty'] ); ?>"><?php endif; endforeach; ?>
 		<div>
 			<?php wc_print_notices(); ?>
 			<div class="panel" style="border-top:0;padding-top:0">
@@ -57,11 +59,16 @@ if ( 'calc' === $menu['type'] ) :
 				<p class="note">הכמויות מעוגלות כלפי מעלה למגש שלם, כך שתמיד יהיה מספיק. <span data-cb="min" <?php echo $a + $k >= $menu['min_guests'] ? 'hidden' : ''; ?> style="color:var(--wine)">התפריט מתאים ל-<?php echo esc_html( $menu['min_guests'] ); ?> אורחים לפחות.</span></p>
 			</div>
 			<div class="panel"><h3>מה מגיע ובאיזו כמות</h3>
+				<p class="note" style="margin-top:-6px">הכמויות מחושבות לפי מספר האורחים. אפשר להוסיף או להוריד בכל מנה עם + ו־−.</p>
+				<div class="cb-reset" data-cb="reset" hidden>
+					<span>שיניתם כמות ב-<b data-cb="changed">0</b> מנות</span>
+					<button type="button" class="btn">↺ חזרה לכמויות המומלצות</button>
+				</div>
 				<div id="cb-rows">
 					<?php foreach ( $calc['rows'] as $r ) : $info = cb_dish_info( $r['product'] ); ?>
 						<div class="qrow"><?php echo cb_t_ph( $info['image'], '', $info['image_source'] ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 							<div><b><?php echo esc_html( $r['name'] ); ?></b><div class="mut sm"><?php echo esc_html( trim( $info['label'] . ' · ' . cb_money( $r['price'] ), ' ·' ) ); ?></div></div>
-							<div class="q"><b><?php echo esc_html( $r['qty'] . ' ' . $r['word'] ); ?></b><small><?php echo $r['pieces'] ? esc_html( $r['pieces'] . ' יחידות' ) : ''; ?></small></div>
+							<div class="q"><b><?php echo esc_html( $r['qty'] ? $r['qty'] . ' ' . $r['word'] : 'ללא' ); ?></b><small><?php echo $r['pieces'] ? esc_html( $r['pieces'] . ' יחידות' ) : ''; ?></small></div>
 						</div>
 					<?php endforeach; ?>
 				</div>
@@ -83,6 +90,7 @@ if ( 'calc' === $menu['type'] ) :
 				<dt style="color:var(--ink);font-weight:600">סה״כ</dt><dd class="tot" data-cb="total"><?php echo esc_html( cb_money( $calc['total'] ) ); ?></dd>
 			</dl>
 			<p class="note" style="margin:-6px 0 16px"><span data-cb="pp"><?php echo esc_html( cb_money( ( $a + $k ) ? $calc['total'] / ( $a + $k ) : 0 ) ); ?></span> לאורח</p>
+			<div class="cb-reset in-sum" data-cb="reset" hidden><span>כמויות שונו ב-<b data-cb="changed">0</b> מנות</span><button type="button" class="btn ghost wide">↺ חזרה לכמויות המומלצות</button></div>
 			<button class="btn wide" type="submit" name="cb_add_menu" value="1"><?php echo $data ? 'עדכון ההזמנה' : 'הוספה להזמנה'; ?></button>
 			<p class="note">שינויים בכמות אפשריים עד 7 ימי עבודה לפני האירוע.</p>
 		</div></aside>

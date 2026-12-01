@@ -142,6 +142,9 @@ function cb_prep_totals( $date ) {
 			$calc = $item->get_meta( '_cb_calc' );
 			if ( $calc && ! empty( $calc['rows'] ) ) {
 				foreach ( $calc['rows'] as $r ) {
+					if ( $r['qty'] <= 0 ) {
+						continue;
+					}
 					$add( (int) $r['product'], (int) $r['qty'], $o->get_order_number() );
 				}
 			} elseif ( $item->get_product_id() && $item->get_product_id() !== cb_menu_product_id() ) {

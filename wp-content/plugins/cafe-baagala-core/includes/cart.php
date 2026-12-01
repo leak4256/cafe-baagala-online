@@ -28,12 +28,19 @@ function cb_read_menu_form( $src ) {
 			$swaps[ absint( $i ) ] = absint( $pid );
 		}
 	}
+	$qty = array();
+	foreach ( (array) ( $src['cb_qty'] ?? array() ) as $i => $n ) {
+		if ( '' !== $n && null !== $n && is_numeric( $n ) ) {
+			$qty[ absint( $i ) ] = max( 0, min( 999, (int) $n ) );
+		}
+	}
 	$diet = array_values( array_intersect( array_map( 'sanitize_text_field', (array) ( $src['cb_diet'] ?? array() ) ), cb_diet_options() ) );
 	return array( $menu, array(
 		'menu_id' => $menu['id'],
 		'adults'  => $adults,
 		'kids'    => $kids,
 		'swaps'   => $swaps,
+		'qty'     => $qty,
 		'diet'    => $diet,
 		'note'    => sanitize_textarea_field( $src['cb_note'] ?? '' ),
 	) );
@@ -68,6 +75,10 @@ add_action( 'wp_loaded', function () {
 		return;
 	}
 	list( $menu, $data ) = $res;
+	if ( cb_menu_calculate( $menu, $data['adults'], $data['kids'], $data['swaps'], $data['qty'] )['total'] <= 0 ) {
+		wc_add_notice( 'לא נבחרו מנות בתפריט.', 'error' );
+		return;
+	}
 	$replace = sanitize_key( $_POST['cb_replace'] ?? '' );
 	if ( $replace && WC()->cart->get_cart_item( $replace ) ) {
 		WC()->cart->remove_cart_item( $replace );
@@ -94,7 +105,7 @@ function cb_cart_calc( $data ) {
 	$key = md5( wp_json_encode( $data ) );
 	if ( ! isset( $cache[ $key ] ) ) {
 		$menu          = cb_menu( $data['menu_id'] );
-		$cache[ $key ] = $menu ? cb_menu_calculate( $menu, $data['adults'], $data['kids'], $data['swaps'] ) : null;
+		$cache[ $key ] = $menu ? cb_menu_calculate( $menu, $data['adults'], $data['kids'], $data['swaps'], $data['qty'] ?? array() ) : null;
 	}
 	return $cache[ $key ];
 }
@@ -153,9 +164,22 @@ function cb_menu_summary_lines( $data, $calc ) {
 	if ( $data['note'] ) {
 		$lines[] = array( 'key' => 'הערה', 'value' => $data['note'] );
 	}
-	$items = array();
+	$items   = array();
+	$removed = array();
+	$changed = 0;
 	foreach ( $calc['rows'] as $r ) {
+		$changed += $r['changed'] ? 1 : 0;
+		if ( $r['qty'] <= 0 ) {
+			$removed[] = $r['name'];
+			continue;
+		}
 		$items[] = $r['name'] . ': ' . $r['qty'] . ' ' . $r['word'] . ( 'kids' === $r['for'] ? ' (ילדים)' : '' );
+	}
+	if ( $changed ) {
+		$lines[] = array( 'key' => 'כמויות', 'value' => 1 === $changed ? 'שונתה ידנית במנה אחת' : 'שונו ידנית ב-' . $changed . ' מנות' );
+	}
+	if ( $removed ) {
+		$lines[] = array( 'key' => 'הוסרו', 'value' => implode( ', ', $removed ) );
 	}
 	$lines[] = array( 'key' => 'מה מגיע', 'value' => implode( ' · ', $items ) );
 	return $lines;

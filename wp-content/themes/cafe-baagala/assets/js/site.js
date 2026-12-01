@@ -31,6 +31,7 @@
 		if (!b) return;
 		var inp = document.getElementById(b.getAttribute('data-step-for'));
 		inp.value = Math.max(+inp.min || 0, (parseInt(inp.value, 10) || 0) + (+b.getAttribute('data-d')));
+		inp.dispatchEvent(new Event('input', { bubbles: true }));
 	});
 
 	/* shop: category chips + search */

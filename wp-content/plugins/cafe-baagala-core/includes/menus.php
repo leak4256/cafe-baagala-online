@@ -114,10 +114,11 @@ function cb_swap_options( $product_id ) {
 /**
  * The calculation. Used by the menu page (via cb_menu_js_data), the cart and the order.
  *
- * @param array $swaps row index => replacement product id (validated here).
+ * @param array $swaps     row index => replacement product id (validated here).
+ * @param array $overrides row index => quantity the customer set by hand (0–999; 0 = leave the dish out).
  * @return array{rows: array, total: float, adults: int, kids: int}
  */
-function cb_menu_calculate( $menu, $adults, $kids = 0, $swaps = array() ) {
+function cb_menu_calculate( $menu, $adults, $kids = 0, $swaps = array(), $overrides = array() ) {
 	$adults = max( 0, (int) $adults );
 	$kids   = $menu['kids'] ? max( 0, (int) $kids ) : 0;
 	$rows   = array();
@@ -136,19 +137,23 @@ function cb_menu_calculate( $menu, $adults, $kids = 0, $swaps = array() ) {
 		if ( ! $info ) {
 			continue;
 		}
-		$qty      = cb_row_quantity( $row['mode'], (float) $row['value'], $guests, $info['capacity'] );
-		$subtotal = $qty * $info['price'];
-		$total   += $subtotal;
-		$rows[]   = array(
-			'index'    => $i,
-			'for'      => $for,
-			'product'  => $pid,
-			'name'     => $info['name'],
-			'qty'      => $qty,
-			'word'     => cb_unit_word( $info, $qty ),
-			'pieces'   => 'units' === $info['kind'] ? $qty * $info['capacity'] : 0,
-			'price'    => $info['price'],
-			'subtotal' => $subtotal,
+		$suggested = cb_row_quantity( $row['mode'], (float) $row['value'], $guests, $info['capacity'] );
+		$changed   = isset( $overrides[ $i ] ) && (int) $overrides[ $i ] !== $suggested;
+		$qty       = $changed ? max( 0, min( 999, (int) $overrides[ $i ] ) ) : $suggested;
+		$subtotal  = $qty * $info['price'];
+		$total    += $subtotal;
+		$rows[]    = array(
+			'index'     => $i,
+			'for'       => $for,
+			'product'   => $pid,
+			'name'      => $info['name'],
+			'qty'       => $qty,
+			'suggested' => $suggested,
+			'changed'   => $changed,
+			'word'      => cb_unit_word( $info, $qty ),
+			'pieces'    => 'units' === $info['kind'] ? $qty * $info['capacity'] : 0,
+			'price'     => $info['price'],
+			'subtotal'  => $subtotal,
 		);
 	}
 	return array( 'rows' => $rows, 'total' => $total, 'adults' => $adults, 'kids' => $kids );
@@ -201,6 +206,25 @@ add_action( 'wp_enqueue_scripts', function () {
 		$menu = cb_menu( get_queried_object_id() );
 		wp_enqueue_script( 'cb-menu', CB_URL . 'assets/menu.js', array(), CB_VERSION, true );
 		wp_localize_script( 'cb-menu', 'CB_MENU', 'calc' === $menu['type'] ? cb_menu_js_data( $menu ) : array( 'id' => $menu['id'], 'groups' => $menu['groups'] ) );
+	} elseif ( is_post_type_archive( 'cb_menu' ) ) {
+		// The menus page prices every calculated menu for adults only, default dishes (as cb_t_menu_price).
+		$list = array();
+		foreach ( get_posts( array( 'post_type' => 'cb_menu', 'numberposts' => -1, 'post_status' => 'publish' ) ) as $post ) {
+			$menu = cb_menu( $post );
+			if ( ! $menu || 'calc' !== $menu['type'] ) {
+				continue;
+			}
+			$rows = array();
+			foreach ( $menu['rows'] as $row ) {
+				$info = cb_dish_info( (int) $row['product'] );
+				if ( $info ) {
+					$rows[] = array( 'mode' => $row['mode'], 'value' => (float) $row['value'], 'for' => $row['for'] ?? 'adults', 'price' => (float) $info['price'], 'capacity' => (int) $info['capacity'] );
+				}
+			}
+			$list[ $menu['id'] ] = array( 'minGuests' => $menu['min_guests'], 'rows' => $rows );
+		}
+		wp_enqueue_script( 'cb-menu', CB_URL . 'assets/menu.js', array(), CB_VERSION, true );
+		wp_localize_script( 'cb-menu', 'CB_MENUS', $list );
 	}
 } );
 

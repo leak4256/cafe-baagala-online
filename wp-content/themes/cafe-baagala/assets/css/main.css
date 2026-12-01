@@ -156,6 +156,22 @@ button,input,select,textarea{font:inherit;color:inherit}
 .qrow .q b{font:300 26px/1 "Frank Ruhl Libre",serif;display:block}
 .qrow .q small{color:var(--mut);font-size:14px}
 .cb-rows-h{margin:22px 0 4px;font-size:20px;color:var(--wine)}
+.qstep{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card)}
+.qstep button{width:36px;height:40px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--ink)}
+.qstep button:hover:not(:disabled){color:var(--wine)}
+.qstep button:disabled{opacity:.3;cursor:not-allowed}
+.qstep b{min-width:84px;text-align:center}
+.qrow .q .qstep b{font:300 22px/1 "Frank Ruhl Libre",serif;display:inline}
+.qrow .q small{display:block;margin-top:6px}
+.qrow.changed .qstep{border-color:var(--wine);background:var(--blush)}
+.qrow.changed .q small{color:var(--wine);font-weight:600}
+.qrow.off>div:not(.q){opacity:.45}
+.cb-reset{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--blush);border:1px solid var(--wine);padding:12px 16px;margin:8px 0 14px;position:sticky;top:76px;z-index:5}
+.admin-bar .cb-reset{top:108px}
+.cb-reset span{color:var(--wine);font-weight:600}
+.cb-reset .btn{min-height:42px;padding:10px 20px}
+.cb-reset.in-sum{position:static;flex-direction:column;align-items:stretch;text-align:center;margin:0 0 12px;padding:12px}
+.cb-reset.in-sum .btn{background:var(--card)}
 .cb-swap{border:0;background:none;color:var(--wine);font-size:14px;padding:4px 0;margin-top:2px;max-width:100%;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .diet{display:flex;flex-wrap:wrap;gap:8px}
 .diet label{border:1px solid var(--line);padding:7px 14px;cursor:pointer}
@@ -327,4 +343,4 @@ main h1{animation:enterUp .8s cubic-bezier(.2,.7,.2,1) both}
 @media(max-width:1080px){.burger{display:inline-flex}.nav{display:none;order:3;width:100%;flex-direction:column;margin:0;border-top:1px solid var(--line);padding-top:8px}.nav.open{display:flex}.nav a{padding:12px 4px;border-bottom:1px solid var(--line);font-size:17px}.cartb{margin-inline-start:auto}}
 @media(max-width:1000px){.foot{grid-template-columns:1fr 1fr}.c3,.offer{grid-template-columns:repeat(2,minmax(0,1fr))}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.trow{grid-template-columns:1fr;gap:24px}.bcard{flex-basis:calc((100% - 48px)/2)}.woocommerce form.checkout{grid-template-columns:1fr}.woocommerce form.checkout #order_review,.woocommerce form.checkout #order_review_heading{grid-column:1;grid-row:auto;position:static;margin-top:0}}
 @media(max-width:900px){.hh,.hs,.pd-top,.pd-main,.recipe,.bfeat{grid-template-columns:1fr;gap:36px}.hsec.flip .rot{order:0}.hs .rot{order:-1}.sum,.recipe aside{position:static}.mbar.show{display:flex}.has-bar{padding-bottom:110px}.qv>div{grid-template-columns:1fr}.qv .ph{min-height:240px}}
-@media(max-width:700px){.top-in{gap:10px}.cartb{padding:8px 12px;font-size:15px}.logo img{height:34px}.tools{top:69px}.c3,.offer,.cform .g2,.cb-grid3{grid-template-columns:1fr}.facts3{grid-template-columns:1fr}.facts3 div+div{border-inline-start:0;border-top:1px solid var(--line)}.facts3 div{padding:14px 0}.arches{gap:12px}.arches .rot{outline-offset:4px}.qrow{grid-template-columns:64px minmax(0,1fr) auto;gap:12px}.qrow .ph{width:64px;height:64px}.bcard{flex-basis:100%}.foot{grid-template-columns:1fr}.facts span+span{border:0;padding-inline-start:0}.woocommerce form .form-row-first,.woocommerce form .form-row-last{width:100%}.cb-seg{grid-template-columns:1fr}.cb-seg label+label{border-inline-start:0;border-top:1px solid var(--line)}}
+@media(max-width:700px){.top-in{gap:10px}.cartb{padding:8px 12px;font-size:15px}.logo img{height:34px}.tools{top:69px}.c3,.offer,.cform .g2,.cb-grid3{grid-template-columns:1fr}.facts3{grid-template-columns:1fr}.facts3 div+div{border-inline-start:0;border-top:1px solid var(--line)}.facts3 div{padding:14px 0}.arches{gap:12px}.arches .rot{outline-offset:4px}.qrow{grid-template-columns:64px minmax(0,1fr) auto;gap:12px}.qrow .ph{width:64px;height:64px}.qrow{grid-template-columns:56px minmax(0,1fr)}.qrow .ph{width:56px;height:56px}.qrow .q{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-direction:row-reverse}.qrow .q small{margin-top:0}.qstep b{min-width:72px}.cb-reset{top:74px}.bcard{flex-basis:100%}.foot{grid-template-columns:1fr}.facts span+span{border:0;padding-inline-start:0}.woocommerce form .form-row-first,.woocommerce form .form-row-last{width:100%}.cb-seg{grid-template-columns:1fr}.cb-seg label+label{border-inline-start:0;border-top:1px solid var(--line)}}
