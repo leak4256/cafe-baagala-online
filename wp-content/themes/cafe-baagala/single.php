@@ -6,7 +6,7 @@ get_header();
 the_post();
 $r    = cb_recipe( get_post() );
 $dish = $r['dish'] ? wc_get_product( $r['dish'] ) : null;
-$meta = '<p class="pmeta">' . ( $r['time'] ? '<span>זמן הכנה: ' . esc_html( $r['time'] ) . '</span>' : '' ) . ( $r['yield'] ? '<span>כמות: ' . esc_html( $r['yield'] ) . '</span>' : '' ) . ( $r['sample'] ? '<span class="sample" style="color:var(--nmut);border-color:var(--nline)">מתכון לדוגמה</span>' : '' ) . '</p>';
+$meta = '<p class="pmeta">' . ( $r['time'] ? '<span>זמן הכנה: ' . esc_html( $r['time'] ) . '</span>' : '' ) . ( $r['yield'] ? '<span>כמות: ' . esc_html( $r['yield'] ) . '</span>' : '' ) . ( $r['sample'] ? '<span class="sample">מתכון לדוגמה</span>' : '' ) . '</p>';
 cb_t_phero( get_the_title(), get_the_excerpt(), $meta );
 ?>
 <section class="band"><div class="wrap recipe">

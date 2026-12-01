@@ -8,17 +8,17 @@ $guests = isset( $_GET['guests'] ) ? absint( $_GET['guests'] ) : 0; // phpcs:ign
 $imgs   = array_slice( cb_menu_image_urls( $menu, 'large' ), 0, 3 );
 $is_ph  = 'choice' === $menu['type'];
 ?>
-<section class="band night"><div class="pd-top">
-	<div>
-		<a class="crumb lnk" href="<?php echo esc_url( get_post_type_archive_link( 'cb_menu' ) ); ?>">→ כל התפריטים</a>
+<section class="band phero has-pics"><div class="wrap ph-in">
+	<div class="ph-t">
+		<a class="crumb" href="<?php echo esc_url( get_post_type_archive_link( 'cb_menu' ) ); ?>">→ כל התפריטים</a>
 		<h1><?php echo esc_html( $menu['title'] ); ?></h1>
-		<p style="font-size:19px;margin-top:14px"><?php echo esc_html( $menu['description'] ); ?></p>
+		<p><?php echo esc_html( $menu['description'] ); ?></p>
 		<div class="facts"><span><?php echo esc_html( $menu['tagline'] ); ?></span><span>מינימום <?php echo esc_html( $menu['min_guests'] ); ?> אורחים</span><span>הזמנה עד <?php echo esc_html( cb_setting( 'lead_hours' ) ); ?> שעות מראש</span></div>
 	</div>
-	<div class="pd-pics<?php echo 1 === count( $imgs ) ? ' one' : ''; ?>">
+	<div class="ph-pics<?php echo 1 === count( $imgs ) ? ' one' : ''; ?>" aria-hidden="true">
 		<?php
-		foreach ( $imgs as $u ) {
-			echo cb_t_ph( $u, '', $is_ph ? 'missing' : 'studio' ); // phpcs:ignore WordPress.Security.EscapeOutput
+		foreach ( array_slice( $imgs, 0, 2 ) as $i => $u ) {
+			echo cb_t_ph( $u, '', $is_ph ? 'missing' : 'studio', $i ? 'pp-sub' : 'pp-main' ); // phpcs:ignore WordPress.Security.EscapeOutput
 		}
 		?>
 	</div>

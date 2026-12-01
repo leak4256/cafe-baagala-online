@@ -7,7 +7,7 @@ $tag   = isset( $_GET['type'] ) ? sanitize_text_field( wp_unslash( $_GET['type']
 $posts = get_posts( array( 'numberposts' => -1, 'tag' => $tag ? sanitize_title( $tag ) : '' ) );
 $types = get_terms( array( 'taxonomy' => 'post_tag', 'hide_empty' => true ) );
 $base  = get_permalink( get_option( 'page_for_posts' ) );
-cb_t_phero( 'בלוג המתכונים', 'המנות שהכי הרבה מבקשים מאיתנו את המתכון שלהן, כפי שאנחנו מכינים אותן במטבח בגמזו. כדי שתוכלו להכין קצת מהקסם גם בבית.' );
+cb_t_phero( 'בלוג המתכונים', 'המנות שהכי הרבה מבקשים מאיתנו את המתכון שלהן, כפי שאנחנו מכינים אותן במטבח בגמזו. כדי שתוכלו להכין קצת מהקסם גם בבית.', '', array( 23, 100 ) );
 
 $meta = static function ( $p ) {
 	$r = cb_recipe( $p );

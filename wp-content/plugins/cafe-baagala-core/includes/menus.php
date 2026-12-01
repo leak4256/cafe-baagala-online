@@ -206,25 +206,6 @@ add_action( 'wp_enqueue_scripts', function () {
 		$menu = cb_menu( get_queried_object_id() );
 		wp_enqueue_script( 'cb-menu', CB_URL . 'assets/menu.js', array(), CB_VERSION, true );
 		wp_localize_script( 'cb-menu', 'CB_MENU', 'calc' === $menu['type'] ? cb_menu_js_data( $menu ) : array( 'id' => $menu['id'], 'groups' => $menu['groups'] ) );
-	} elseif ( is_post_type_archive( 'cb_menu' ) ) {
-		// The menus page prices every calculated menu for adults only, default dishes (as cb_t_menu_price).
-		$list = array();
-		foreach ( get_posts( array( 'post_type' => 'cb_menu', 'numberposts' => -1, 'post_status' => 'publish' ) ) as $post ) {
-			$menu = cb_menu( $post );
-			if ( ! $menu || 'calc' !== $menu['type'] ) {
-				continue;
-			}
-			$rows = array();
-			foreach ( $menu['rows'] as $row ) {
-				$info = cb_dish_info( (int) $row['product'] );
-				if ( $info ) {
-					$rows[] = array( 'mode' => $row['mode'], 'value' => (float) $row['value'], 'for' => $row['for'] ?? 'adults', 'price' => (float) $info['price'], 'capacity' => (int) $info['capacity'] );
-				}
-			}
-			$list[ $menu['id'] ] = array( 'minGuests' => $menu['min_guests'], 'rows' => $rows );
-		}
-		wp_enqueue_script( 'cb-menu', CB_URL . 'assets/menu.js', array(), CB_VERSION, true );
-		wp_localize_script( 'cb-menu', 'CB_MENUS', $list );
 	}
 } );
 

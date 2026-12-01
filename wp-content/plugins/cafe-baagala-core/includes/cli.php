@@ -46,11 +46,12 @@ class CB_CLI {
 		if ( isset( $this->images[ $file ] ) ) {
 			return $this->images[ $file ];
 		}
+		$src   = "{$this->dir}/images/{$file}";
 		$found = get_posts( array( 'post_type' => 'attachment', 'post_status' => 'inherit', 'meta_key' => '_cb_image_file', 'meta_value' => $file, 'fields' => 'ids', 'numberposts' => 1 ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
 		if ( $found ) {
+			$this->refresh_image( $found[0], $src );
 			return $this->images[ $file ] = $found[0];
 		}
-		$src = "{$this->dir}/images/{$file}";
 		if ( ! file_exists( $src ) ) {
 			return 0;
 		}
@@ -62,7 +63,24 @@ class CB_CLI {
 			return 0;
 		}
 		update_post_meta( $id, '_cb_image_file', $file );
+		update_post_meta( $id, '_cb_image_hash', md5_file( $src ) );
 		return $this->images[ $file ] = $id;
+	}
+
+	/** When data/images has a new version of an image, replace the media file and its sizes. */
+	private function refresh_image( $id, $src ) {
+		if ( ! file_exists( $src ) ) {
+			return;
+		}
+		$hash = md5_file( $src );
+		$path = get_attached_file( $id );
+		$old  = get_post_meta( $id, '_cb_image_hash', true ) ?: ( $path && file_exists( $path ) ? md5_file( $path ) : '' );
+		if ( $old !== $hash && $path ) {
+			copy( $src, $path );
+			wp_update_attachment_metadata( $id, wp_generate_attachment_metadata( $id, $path ) );
+			WP_CLI::log( 'Image updated: ' . basename( $src ) );
+		}
+		update_post_meta( $id, '_cb_image_hash', $hash );
 	}
 
 	private function term( $name ) {

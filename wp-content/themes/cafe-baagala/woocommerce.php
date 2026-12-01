@@ -12,7 +12,7 @@ if ( is_shop() || is_product_taxonomy() ) :
 	usort( $products, static fn( $a, $b ) => (int) ( 'missing' === $a->get_meta( '_cb_image_source' ) ) <=> (int) ( 'missing' === $b->get_meta( '_cb_image_source' ) ) );
 	$cats     = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => true, 'exclude' => array( (int) get_option( 'default_product_cat' ) ) ) );
 	$start    = isset( $_GET['cat'] ) ? sanitize_text_field( wp_unslash( $_GET['cat'] ) ) : ( is_product_category() ? single_term_title( '', false ) : 'הכל' ); // phpcs:ignore WordPress.Security.NonceVerification
-	cb_t_phero( 'הזמנה אונליין', sprintf( 'כל המנות שלנו, אחת אחת. מגש קישים לישיבת הבוקר, עוגה לשולחן השבת או כמה שוטים מתוקים להפתעה במשרד: בוחרים, משלמים, ומקבלים מוכן להגשה.%s', (float) cb_setting( 'min_items_order' ) > 0 ? ' מינימום הזמנה ' . cb_money( cb_setting( 'min_items_order' ) ) . '.' : '' ) );
+	cb_t_phero( 'הזמנה אונליין', sprintf( 'כל המנות שלנו, אחת אחת. מגש קישים לישיבת הבוקר, עוגה לשולחן השבת או כמה שוטים מתוקים להפתעה במשרד: בוחרים, משלמים, ומקבלים מוכן להגשה.%s', (float) cb_setting( 'min_items_order' ) > 0 ? ' מינימום הזמנה ' . cb_money( cb_setting( 'min_items_order' ) ) . '.' : '' ), '', array( 1, 112 ) );
 	?>
 	<section class="band" style="padding-top:12px"><div class="wrap" id="shop" data-start="<?php echo esc_attr( $start ); ?>">
 		<?php woocommerce_output_all_notices(); ?>

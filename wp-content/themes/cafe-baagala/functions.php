@@ -14,7 +14,7 @@ add_action( 'after_setup_theme', function () {
 
 add_action( 'wp_enqueue_scripts', function () {
 	$v = wp_get_theme()->get( 'Version' );
-	wp_enqueue_style( 'cb-fonts', 'https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&family=Assistant:wght@300;400;600&display=swap', array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
+	wp_enqueue_style( 'cb-fonts', 'https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&family=Heebo:wght@400;500;600;700&display=swap', array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
 	$deps = wp_style_is( 'woocommerce-general', 'registered' ) ? array( 'woocommerce-general' ) : array();
 	wp_enqueue_style( 'cb-main', get_theme_file_uri( 'assets/css/main.css' ), $deps, $v );
 	wp_enqueue_script( 'cb-site', get_theme_file_uri( 'assets/js/site.js' ), array(), $v, true );
@@ -43,8 +43,8 @@ function cb_t_product( $legacy ) {
 		$map = array();
 		global $wpdb;
 		foreach ( $wpdb->get_results( "SELECT post_id, meta_key, meta_value FROM {$wpdb->postmeta} WHERE meta_key IN ('_cb_legacy_id','_cb_legacy_aliases') AND meta_value <> ''" ) as $r ) { // phpcs:ignore WordPress.DB.DirectDatabaseQuery
-			foreach ( explode( ',', $r->meta_value ) as $legacy ) {
-				$map[ (int) $legacy ] = (int) $r->post_id;
+			foreach ( explode( ',', $r->meta_value ) as $old_id ) {
+				$map[ (int) $old_id ] = (int) $r->post_id;
 			}
 		}
 	}
@@ -86,9 +86,28 @@ function cb_t_dish_urls( $legacy_ids ) {
 	return array_map( static fn( $id ) => cb_t_dish( $id )['url'], $legacy_ids );
 }
 
-/** Black page opening with a title and a short description. */
-function cb_t_phero( $title, $text, $extra = '' ) {
-	printf( '<section class="band night phero"><div class="wrap"><h1>%s</h1><p>%s</p>%s</div></section>', esc_html( $title ), esc_html( $text ), $extra ); // phpcs:ignore WordPress.Security.EscapeOutput -- $extra is built by templates from escaped parts.
+/**
+ * Page opening: a bold title and a short description, with up to two dish photos beside it.
+ *
+ * @param string $extra  HTML built by the template from escaped parts.
+ * @param array  $dishes Old-site dish ids for the photos (none: text only).
+ * @param string $kicker Small line above the title.
+ */
+function cb_t_phero( $title, $text, $extra = '', $dishes = array(), $kicker = '' ) {
+	$pics = '';
+	foreach ( array_slice( $dishes, 0, 2 ) as $i => $id ) {
+		$d     = cb_t_dish( $id );
+		$pics .= cb_t_ph( $d['url'], $i ? '' : $d['name'], $d['source'], $i ? 'pp-sub' : 'pp-main' );
+	}
+	printf(
+		'<section class="band phero%s"><div class="wrap ph-in"><div class="ph-t">%s<h1>%s</h1>%s%s</div>%s</div></section>',
+		$pics ? ' has-pics' : '',
+		$kicker ? '<span class="kick">' . esc_html( $kicker ) . '</span>' : '',
+		esc_html( $title ),
+		$text ? '<p>' . esc_html( $text ) . '</p>' : '',
+		$extra, // phpcs:ignore WordPress.Security.EscapeOutput
+		$pics ? '<div class="ph-pics" aria-hidden="true">' . $pics . '</div>' : ''
+	);
 }
 
 /** Top navigation: label => [url, is current]. */
@@ -103,11 +122,4 @@ function cb_t_nav() {
 		'בלוג המתכונים' => array( $blog, is_home() || is_singular( 'post' ) ),
 		'הסיפור שלנו'   => array( home_url( '/story/' ), is_page( 'story' ) ),
 	);
-}
-
-/** Per-guest price of a calculated menu at a given number of guests (for cards). */
-function cb_t_menu_price( $menu, $guests ) {
-	$g = max( $menu['min_guests'], $guests );
-	$c = cb_menu_calculate( $menu, $g, 0 );
-	return array( 'guests' => $g, 'total' => $c['total'], 'pp' => $g ? $c['total'] / $g : 0 );
 }

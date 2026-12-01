@@ -1,5 +1,4 @@
-/* Menus page: live price per menu as the guest count changes.
-   Menu page: live quantities and price (same formula as cb_menu_calculate in PHP),
+/* Menu page: live quantities and price (same formula as cb_menu_calculate in PHP),
    manual quantity changes with a reset, or pick limits for "choice" menus.
    The server recalculates everything on submit. */
 (function () {
@@ -11,29 +10,6 @@
 		if (value <= 0 || guests <= 0) return 0;
 		var raw = mode === 'pieces' ? guests * value / Math.max(1, capacity) : guests / value;
 		return Math.max(1, Math.ceil(Math.round(raw * 1e6) / 1e6));
-	}
-	var withGuests = function (href, n) { var u = new URL(href, location.href); u.searchParams.set('guests', n); return u.toString(); };
-
-	/* ---------- menus page (archive): adults only, default dishes, like cb_t_menu_price() ---------- */
-	var L = window.CB_MENUS, mG = $('#mG');
-	if (L && mG) {
-		var price = function () {
-			var n = Math.max(1, parseInt(mG.value, 10) || 1);
-			$$('[data-menu-price]').forEach(function (box) {
-				var M = L[box.getAttribute('data-menu-price')];
-				if (!M) return;
-				var g = Math.max(M.minGuests, n), total = 0;
-				M.rows.forEach(function (r) { if (r.for !== 'kids') total += qty(r.mode, r.value, g, r.capacity) * r.price; });
-				$('[data-p="pp"]', box).textContent = money(total / g);
-				$('[data-p="total"]', box).textContent = money(total);
-				$('[data-p="guests"]', box).textContent = g;
-			});
-			$$('a[data-keep-guests]').forEach(function (a) { a.href = withGuests(a.href, n); });
-			try { history.replaceState(null, '', withGuests(location.href, n)); } catch (e) {}
-		};
-		mG.addEventListener('input', price);
-		mG.closest('form').addEventListener('submit', function (e) { e.preventDefault(); price(); });
-		return;
 	}
 
 	var D = window.CB_MENU;
