@@ -1,20 +1,21 @@
 #!/usr/bin/env bash
 # Local development site for Cafe Baagala: WordPress + WooCommerce + this repo's theme and plugin.
-# Usage: scripts/setup-dev.sh [wp-dir]   (default /srv/wp). Needs PHP 8.1+, MariaDB/MySQL, unzip, curl.
+# Usage: [DB_NAME=cafe] scripts/setup-dev.sh [wp-dir]   (default /srv/wp). Needs PHP 8.1+, MariaDB/MySQL, unzip, curl.
 # Then: php -S 127.0.0.1:8080 -t /srv/wp   → http://localhost:8080  (admin / admin)
 set -euo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 WP_DIR="${1:-/srv/wp}"
 WP="wp --allow-root --path=$WP_DIR"
+DB_NAME="${DB_NAME:-cafe}"
 command -v wp >/dev/null || { curl -sSL -o /usr/local/bin/wp https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar; chmod +x /usr/local/bin/wp; }
 
 service mariadb start >/dev/null 2>&1 || true
-mysql -uroot -e "CREATE DATABASE IF NOT EXISTS cafe CHARACTER SET utf8mb4; CREATE USER IF NOT EXISTS 'cafe'@'localhost' IDENTIFIED BY 'cafe'; GRANT ALL ON cafe.* TO 'cafe'@'localhost'; FLUSH PRIVILEGES;"
+mysql -uroot -e "CREATE DATABASE IF NOT EXISTS $DB_NAME CHARACTER SET utf8mb4; CREATE USER IF NOT EXISTS 'cafe'@'localhost' IDENTIFIED BY 'cafe'; GRANT ALL ON $DB_NAME.* TO 'cafe'@'localhost'; FLUSH PRIVILEGES;"
 
 mkdir -p "$WP_DIR"
 if [ ! -f "$WP_DIR/wp-load.php" ]; then $WP core download; fi
 if [ ! -f "$WP_DIR/wp-config.php" ]; then
-  $WP config create --dbname=cafe --dbuser=cafe --dbpass=cafe --dbhost=127.0.0.1
+  $WP config create --dbname=$DB_NAME --dbuser=cafe --dbpass=cafe --dbhost=127.0.0.1
   # Cloud sessions reach the internet only through a local proxy.
   if [ -n "${HTTPS_PROXY:-}" ]; then
     $WP config set WP_PROXY_HOST "$(echo "$HTTPS_PROXY" | sed -E 's#https?://##; s#:.*##')"
