@@ -8,6 +8,8 @@ get_header();
 if ( is_shop() || is_product_taxonomy() ) :
 	$menu_pid = cb_menu_product_id();
 	$products = wc_get_products( array( 'status' => 'publish', 'limit' => -1, 'visibility' => 'catalog', 'orderby' => 'menu_order title', 'order' => 'ASC', 'exclude' => array( $menu_pid ) ) );
+	// Dishes with a photo first; placeholders at the end of each category.
+	usort( $products, static fn( $a, $b ) => (int) ( 'missing' === $a->get_meta( '_cb_image_source' ) ) <=> (int) ( 'missing' === $b->get_meta( '_cb_image_source' ) ) );
 	$cats     = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => true, 'exclude' => array( (int) get_option( 'default_product_cat' ) ) ) );
 	$start    = isset( $_GET['cat'] ) ? sanitize_text_field( wp_unslash( $_GET['cat'] ) ) : ( is_product_category() ? single_term_title( '', false ) : 'הכל' ); // phpcs:ignore WordPress.Security.NonceVerification
 	cb_t_phero( 'הזמנה אונליין', sprintf( 'כל המנות שלנו, אחת אחת. מגש קישים לישיבת הבוקר, עוגה לשולחן השבת או כמה שוטים מתוקים להפתעה במשרד: בוחרים, משלמים, ומקבלים מוכן להגשה.%s', (float) cb_setting( 'min_items_order' ) > 0 ? ' מינימום הזמנה ' . cb_money( cb_setting( 'min_items_order' ) ) . '.' : '' ) );

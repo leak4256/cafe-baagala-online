@@ -75,7 +75,9 @@ function cb_t_ph( $url, $alt = '', $source = 'studio', $class = '' ) {
 function cb_t_rot( $urls, $class = '' ) {
 	$out = '<div class="rot' . ( $class ? ' ' . esc_attr( $class ) : '' ) . '">';
 	foreach ( array_values( $urls ) as $i => $u ) {
-		$out .= sprintf( '<img src="%s" alt=""%s>', esc_url( $u ), $i ? ' loading="lazy"' : ' class="on"' );
+		// Arches sit in the first screen: load all their images up front so none fades in empty.
+		$lazy = $i && 'arch' !== $class ? ' loading="lazy"' : '';
+		$out .= sprintf( '<img src="%s" alt=""%s%s>', esc_url( $u ), $lazy, $i ? '' : ' class="on"' );
 	}
 	return $out . '</div>';
 }
