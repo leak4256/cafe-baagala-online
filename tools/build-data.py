@@ -36,7 +36,7 @@ for i, it in enumerate(items):
     if it['sec'] in SKIP: continue
     key = (it['n'], it['p'])
     if key in seen:
-        seen[key]['categories'].append(it['sec']); continue
+        seen[key]['categories'].append(it['sec']); seen[key]['aliases'].append(i); continue
     d = full(i); k, c, u = parse(d, it['sec'])
     price = float(re.sub(r'[^\d.]', '', it['p'].split('–')[0]) or 0)
     has = os.path.exists(f'{IMG}/d{i}.jpg')
@@ -44,7 +44,7 @@ for i, it in enumerate(items):
     o = dict(id=i, name=it['n'].replace('\\', '/'), categories=[it['sec']], description=d, price=price, unit_kind=k,
              capacity=c, unit_label=u, image=f'd{i}.jpg' if has else 'placeholder.jpg',
              image_source='ai' if i in ai else ('studio' if has else 'missing'),
-             available='לא זמין' not in it['p'])
+             available='לא זמין' not in it['p'], aliases=[])
     seen[key] = o; out.append(o)
 # Extra item that appears in a quote but not on the old site (price from quote PQ26CB000564)
 out.append(dict(id=900, name='צ׳יפס אפוי בתנור', categories=['פסטות, מוקפצים ותפוחי אדמה'],

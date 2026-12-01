@@ -13,7 +13,10 @@
   "unit_label": "12 יח׳ במגש",
   "image": "d0.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   65
+  ]
  },
  {
   "id": 1,
@@ -29,7 +32,10 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d1.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   69
+  ]
  },
  {
   "id": 2,
@@ -45,7 +51,10 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d2.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   66
+  ]
  },
  {
   "id": 3,
@@ -61,7 +70,10 @@
   "unit_label": "מחיר ליחידה",
   "image": "d3.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   33
+  ]
  },
  {
   "id": 4,
@@ -77,7 +89,10 @@
   "unit_label": "מחיר ליחידה",
   "image": "d4.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   32
+  ]
  },
  {
   "id": 5,
@@ -93,7 +108,10 @@
   "unit_label": "מחיר ליחידה",
   "image": "d5.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   34
+  ]
  },
  {
   "id": 6,
@@ -109,7 +127,10 @@
   "unit_label": "ל-30 איש",
   "image": "d6.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   30
+  ]
  },
  {
   "id": 7,
@@ -125,7 +146,10 @@
   "unit_label": "24 יח׳ במגש",
   "image": "d7.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   67
+  ]
  },
  {
   "id": 8,
@@ -140,7 +164,8 @@
   "unit_label": "24 יח׳ במגש",
   "image": "d8.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 9,
@@ -156,7 +181,10 @@
   "unit_label": "24 יח׳ במגש",
   "image": "d9.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   36
+  ]
  },
  {
   "id": 10,
@@ -172,7 +200,10 @@
   "unit_label": "",
   "image": "d10.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   35
+  ]
  },
  {
   "id": 11,
@@ -187,7 +218,8 @@
   "unit_label": "24 יח׳ במגש",
   "image": "d11.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 12,
@@ -203,7 +235,10 @@
   "unit_label": "מחיר ליחידה",
   "image": "d12.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": [
+   40
+  ]
  },
  {
   "id": 13,
@@ -219,7 +254,10 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d13.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": [
+   68
+  ]
  },
  {
   "id": 14,
@@ -234,7 +272,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d14.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 15,
@@ -249,7 +288,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d15.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 16,
@@ -264,7 +304,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d16.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 17,
@@ -279,7 +320,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d17.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 18,
@@ -294,7 +336,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d18.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 19,
@@ -309,7 +352,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d19.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 20,
@@ -325,7 +369,10 @@
   "unit_label": "ל-18–20 איש",
   "image": "d20.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   91
+  ]
  },
  {
   "id": 21,
@@ -341,7 +388,10 @@
   "unit_label": "ל-18–20 איש",
   "image": "d21.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": [
+   31
+  ]
  },
  {
   "id": 22,
@@ -356,7 +406,8 @@
   "unit_label": "ל-18–20 איש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 23,
@@ -371,7 +422,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d23.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 24,
@@ -386,7 +438,8 @@
   "unit_label": "ל-18–20 איש",
   "image": "d24.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 25,
@@ -401,7 +454,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d25.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 26,
@@ -416,7 +470,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d26.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 27,
@@ -431,7 +486,8 @@
   "unit_label": "ל-18–20 איש",
   "image": "d27.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 28,
@@ -446,7 +502,8 @@
   "unit_label": "ל-16–18 איש",
   "image": "d28.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 29,
@@ -462,7 +519,10 @@
   "unit_label": "ל-15 איש",
   "image": "d29.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   92
+  ]
  },
  {
   "id": 37,
@@ -477,7 +537,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d37.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 38,
@@ -492,7 +553,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d38.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 39,
@@ -507,7 +569,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d39.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 41,
@@ -522,7 +585,8 @@
   "unit_label": "ל-15–17 איש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 42,
@@ -537,7 +601,8 @@
   "unit_label": "ל-15–17 איש",
   "image": "d42.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 43,
@@ -552,7 +617,8 @@
   "unit_label": "קערה",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 44,
@@ -567,7 +633,8 @@
   "unit_label": "קערה",
   "image": "d44.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 45,
@@ -582,7 +649,8 @@
   "unit_label": "קערה",
   "image": "d45.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 46,
@@ -597,7 +665,8 @@
   "unit_label": "קערה",
   "image": "d46.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 47,
@@ -612,7 +681,8 @@
   "unit_label": "קערה",
   "image": "d47.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 48,
@@ -627,7 +697,8 @@
   "unit_label": "קערה",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 49,
@@ -642,7 +713,8 @@
   "unit_label": "קערה",
   "image": "d49.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 50,
@@ -657,7 +729,8 @@
   "unit_label": "קערה",
   "image": "d50.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 51,
@@ -672,7 +745,8 @@
   "unit_label": "קערה",
   "image": "d51.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 52,
@@ -687,7 +761,8 @@
   "unit_label": "קערה",
   "image": "d52.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 53,
@@ -702,7 +777,8 @@
   "unit_label": "קערה",
   "image": "d53.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 54,
@@ -717,7 +793,8 @@
   "unit_label": "ל-18–20 איש",
   "image": "d54.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 55,
@@ -732,7 +809,8 @@
   "unit_label": "",
   "image": "d55.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 56,
@@ -747,7 +825,8 @@
   "unit_label": "24 יח׳ במגש",
   "image": "d56.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 57,
@@ -762,7 +841,8 @@
   "unit_label": "12 פרוסות",
   "image": "d57.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 58,
@@ -777,7 +857,8 @@
   "unit_label": "22 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 59,
@@ -792,7 +873,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 60,
@@ -807,7 +889,8 @@
   "unit_label": "10 יח׳ במגש",
   "image": "d60.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 61,
@@ -822,7 +905,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d61.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 62,
@@ -837,7 +921,8 @@
   "unit_label": "",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 63,
@@ -852,7 +937,8 @@
   "unit_label": "24 יח׳ במגש",
   "image": "d63.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 64,
@@ -867,7 +953,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d64.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 70,
@@ -882,7 +969,8 @@
   "unit_label": "ל-15–18 איש",
   "image": "d70.jpg",
   "image_source": "ai",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 71,
@@ -897,7 +985,8 @@
   "unit_label": "10 פרוסות",
   "image": "d71.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 72,
@@ -912,7 +1001,8 @@
   "unit_label": "10 פרוסות",
   "image": "d72.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 73,
@@ -927,7 +1017,8 @@
   "unit_label": "10 פרוסות",
   "image": "d73.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 74,
@@ -942,7 +1033,8 @@
   "unit_label": "10 פרוסות",
   "image": "d74.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 75,
@@ -957,7 +1049,8 @@
   "unit_label": "10 פרוסות",
   "image": "d75.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 76,
@@ -972,7 +1065,8 @@
   "unit_label": "10 פרוסות",
   "image": "d76.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 77,
@@ -987,7 +1081,8 @@
   "unit_label": "ל-15 איש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 78,
@@ -1002,7 +1097,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d78.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 79,
@@ -1017,7 +1113,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d79.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 80,
@@ -1032,7 +1129,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 81,
@@ -1047,7 +1145,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d81.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 82,
@@ -1062,7 +1161,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 83,
@@ -1077,7 +1177,8 @@
   "unit_label": "ל-10–12 איש",
   "image": "d83.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 84,
@@ -1092,7 +1193,8 @@
   "unit_label": "ל-20 איש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 85,
@@ -1107,7 +1209,8 @@
   "unit_label": "כ-10 מנות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 86,
@@ -1122,7 +1225,8 @@
   "unit_label": "כ-10 מנות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 87,
@@ -1137,7 +1241,8 @@
   "unit_label": "כ-10 מנות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 88,
@@ -1152,7 +1257,8 @@
   "unit_label": "כ-10 מנות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 89,
@@ -1167,7 +1273,8 @@
   "unit_label": "100 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 90,
@@ -1182,7 +1289,8 @@
   "unit_label": "80 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 93,
@@ -1197,7 +1305,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 94,
@@ -1212,7 +1321,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d94.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 95,
@@ -1227,7 +1337,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d95.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 96,
@@ -1242,7 +1353,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d96.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 97,
@@ -1257,7 +1369,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d97.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 98,
@@ -1273,7 +1386,10 @@
   "unit_label": "מחיר ליחידה",
   "image": "d98.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": [
+   148
+  ]
  },
  {
   "id": 99,
@@ -1288,7 +1404,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 100,
@@ -1303,7 +1420,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d100.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 101,
@@ -1318,7 +1436,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d101.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 102,
@@ -1333,7 +1452,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d102.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 103,
@@ -1348,7 +1468,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d103.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 104,
@@ -1363,7 +1484,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": false
+  "available": false,
+  "aliases": []
  },
  {
   "id": 105,
@@ -1378,7 +1500,8 @@
   "unit_label": "ל-22–25 איש",
   "image": "d105.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 106,
@@ -1393,7 +1516,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d106.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 107,
@@ -1408,7 +1532,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d107.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 108,
@@ -1423,7 +1548,8 @@
   "unit_label": "ל-15–20 איש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 109,
@@ -1438,7 +1564,8 @@
   "unit_label": "ל-15–20 איש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 110,
@@ -1453,7 +1580,8 @@
   "unit_label": "16 פרוסות",
   "image": "d110.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 111,
@@ -1468,7 +1596,8 @@
   "unit_label": "16 פרוסות",
   "image": "d111.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 112,
@@ -1483,7 +1612,8 @@
   "unit_label": "16 פרוסות",
   "image": "d112.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 113,
@@ -1498,7 +1628,8 @@
   "unit_label": "16 פרוסות",
   "image": "d113.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 114,
@@ -1513,7 +1644,8 @@
   "unit_label": "16 פרוסות",
   "image": "d114.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 115,
@@ -1528,7 +1660,8 @@
   "unit_label": "16 פרוסות",
   "image": "d115.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 116,
@@ -1543,7 +1676,8 @@
   "unit_label": "16 פרוסות",
   "image": "d116.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 117,
@@ -1558,7 +1692,8 @@
   "unit_label": "16 פרוסות",
   "image": "d117.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 118,
@@ -1573,7 +1708,8 @@
   "unit_label": "16 פרוסות",
   "image": "d118.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 119,
@@ -1588,7 +1724,8 @@
   "unit_label": "16 פרוסות",
   "image": "d119.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 120,
@@ -1603,7 +1740,8 @@
   "unit_label": "16 פרוסות",
   "image": "d120.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 121,
@@ -1618,7 +1756,8 @@
   "unit_label": "16 פרוסות",
   "image": "d121.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 122,
@@ -1633,7 +1772,8 @@
   "unit_label": "16 פרוסות",
   "image": "d122.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 123,
@@ -1648,7 +1788,8 @@
   "unit_label": "16 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 124,
@@ -1663,7 +1804,8 @@
   "unit_label": "16 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 125,
@@ -1678,7 +1820,8 @@
   "unit_label": "16 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 126,
@@ -1693,7 +1836,8 @@
   "unit_label": "16 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 127,
@@ -1708,7 +1852,8 @@
   "unit_label": "16 פרוסות",
   "image": "d127.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 128,
@@ -1723,7 +1868,8 @@
   "unit_label": "16 פרוסות",
   "image": "d128.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 129,
@@ -1738,7 +1884,8 @@
   "unit_label": "16 פרוסות",
   "image": "d129.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 130,
@@ -1753,7 +1900,8 @@
   "unit_label": "16 פרוסות",
   "image": "d130.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 131,
@@ -1768,7 +1916,8 @@
   "unit_label": "16 פרוסות",
   "image": "d131.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 132,
@@ -1783,7 +1932,8 @@
   "unit_label": "16 פרוסות",
   "image": "d132.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 133,
@@ -1798,7 +1948,8 @@
   "unit_label": "16 פרוסות",
   "image": "d133.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 134,
@@ -1813,7 +1964,8 @@
   "unit_label": "16 פרוסות",
   "image": "d134.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 135,
@@ -1828,7 +1980,8 @@
   "unit_label": "16 פרוסות",
   "image": "d135.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 136,
@@ -1843,7 +1996,8 @@
   "unit_label": "16 פרוסות",
   "image": "d136.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 137,
@@ -1858,7 +2012,8 @@
   "unit_label": "16 פרוסות",
   "image": "d137.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 138,
@@ -1873,7 +2028,8 @@
   "unit_label": "16 פרוסות",
   "image": "d138.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 139,
@@ -1888,7 +2044,8 @@
   "unit_label": "16 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 140,
@@ -1903,7 +2060,8 @@
   "unit_label": "16 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 141,
@@ -1918,7 +2076,8 @@
   "unit_label": "12 פרוסות",
   "image": "d141.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 142,
@@ -1933,7 +2092,8 @@
   "unit_label": "12 פרוסות",
   "image": "d142.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 143,
@@ -1948,7 +2108,8 @@
   "unit_label": "12 פרוסות",
   "image": "d143.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 144,
@@ -1963,7 +2124,8 @@
   "unit_label": "מחיר ליחידה",
   "image": "d144.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 145,
@@ -1978,7 +2140,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d145.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 146,
@@ -1993,7 +2156,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 147,
@@ -2008,7 +2172,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "d147.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 149,
@@ -2023,7 +2188,8 @@
   "unit_label": "16 פרוסות",
   "image": "d149.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 150,
@@ -2038,7 +2204,8 @@
   "unit_label": "16 פרוסות",
   "image": "d150.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 151,
@@ -2053,7 +2220,8 @@
   "unit_label": "16 פרוסות",
   "image": "d151.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 152,
@@ -2068,7 +2236,8 @@
   "unit_label": "16 פרוסות",
   "image": "d152.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 153,
@@ -2083,7 +2252,8 @@
   "unit_label": "16 פרוסות",
   "image": "d153.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 154,
@@ -2098,7 +2268,8 @@
   "unit_label": "16 פרוסות",
   "image": "d154.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 155,
@@ -2113,7 +2284,8 @@
   "unit_label": "16 פרוסות",
   "image": "d155.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 156,
@@ -2128,7 +2300,8 @@
   "unit_label": "16 פרוסות",
   "image": "d156.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 157,
@@ -2143,7 +2316,8 @@
   "unit_label": "16 פרוסות",
   "image": "d157.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 158,
@@ -2158,7 +2332,8 @@
   "unit_label": "16 פרוסות",
   "image": "d158.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 159,
@@ -2173,7 +2348,8 @@
   "unit_label": "",
   "image": "d159.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 160,
@@ -2188,7 +2364,8 @@
   "unit_label": "16 פרוסות",
   "image": "d160.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 161,
@@ -2203,7 +2380,8 @@
   "unit_label": "16 פרוסות",
   "image": "d161.jpg",
   "image_source": "studio",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 162,
@@ -2218,7 +2396,8 @@
   "unit_label": "18 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 163,
@@ -2233,7 +2412,8 @@
   "unit_label": "18 פרוסות",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 164,
@@ -2248,7 +2428,8 @@
   "unit_label": "20 יח׳ במגש",
   "image": "placeholder.jpg",
   "image_source": "missing",
-  "available": true
+  "available": true,
+  "aliases": []
  },
  {
   "id": 900,

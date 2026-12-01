@@ -92,7 +92,11 @@ class CB_CLI {
 			$p->update_meta_data( '_cb_capacity', $d['capacity'] );
 			$p->update_meta_data( '_cb_unit_label', $d['unit_label'] );
 			$p->update_meta_data( '_cb_image_source', $d['image_source'] );
+			$p->update_meta_data( '_cb_legacy_aliases', implode( ',', $d['aliases'] ?? array() ) );
 			$this->products[ $d['id'] ] = $p->save();
+			foreach ( $d['aliases'] ?? array() as $alias ) {
+				$this->products[ $alias ] = $this->products[ $d['id'] ];
+			}
 			$bar->tick();
 		}
 		$bar->finish();

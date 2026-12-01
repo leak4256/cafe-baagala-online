@@ -43,6 +43,16 @@ function cb_diet_options() {
 	return array( 'פרווה', 'טבעוני', 'ללא גלוטן', 'ללא סוכר' );
 }
 
+/** "a · b · c" as one line per item, for screens (emails in plain text keep the dots). */
+function cb_lines_html( $value ) {
+	$parts = array_map( 'esc_html', explode( ' · ', (string) $value ) );
+	return count( $parts ) > 2 ? '<span class="cb-lines">' . implode( '<br>', $parts ) . '</span>' : implode( ' · ', $parts );
+}
+
+add_filter( 'woocommerce_order_item_display_meta_value', function ( $display, $meta ) {
+	return 'מה מגיע' === $meta->key ? cb_lines_html( wp_strip_all_tags( $display ) ) : $display;
+}, 10, 2 );
+
 /* The form posts to the menu page itself; handled once WooCommerce's cart is loaded. */
 add_action( 'wp_loaded', function () {
 	if ( empty( $_POST['cb_add_menu'] ) || ! function_exists( 'WC' ) || ! WC()->cart ) {
@@ -109,7 +119,11 @@ add_action( 'woocommerce_before_calculate_totals', function ( $cart ) {
 add_filter( 'woocommerce_cart_item_name', function ( $name, $item ) {
 	if ( ! empty( $item['cb_menu'] ) ) {
 		$menu = cb_menu( $item['cb_menu']['menu_id'] );
-		return $menu ? sprintf( '<a href="%s">תפריט %s</a>', esc_url( $menu['url'] ), esc_html( $menu['title'] ) ) : $name;
+		if ( ! $menu ) {
+			return $name;
+		}
+		$edit = is_cart() ? sprintf( ' <a class="cb-edit" href="%s">עריכת התפריט</a>', esc_url( add_query_arg( 'edit', $item['key'], $menu['url'] ) ) ) : '';
+		return sprintf( '<a href="%s">תפריט %s</a>%s', esc_url( $menu['url'] ), esc_html( $menu['title'] ), $edit );
 	}
 	return $name;
 }, 10, 2 );
@@ -156,14 +170,8 @@ add_filter( 'woocommerce_get_item_data', function ( $out, $item ) {
 		return $out;
 	}
 	foreach ( cb_menu_summary_lines( $item['cb_menu'], $calc ) as $l ) {
-		$out[] = array( 'key' => $l['key'], 'value' => $l['value'] );
+		$out[] = array( 'key' => $l['key'], 'value' => $l['value'], 'display' => cb_lines_html( $l['value'] ) );
 	}
-	$menu  = cb_menu( $item['cb_menu']['menu_id'] );
-	$out[] = array(
-		'key'     => 'עריכה',
-		'value'   => 'עריכה',
-		'display' => sprintf( '<a href="%s">עריכת התפריט</a>', esc_url( add_query_arg( 'edit', $item['key'], $menu['url'] ) ) ),
-	);
 	return $out;
 }, 10, 2 );
 
