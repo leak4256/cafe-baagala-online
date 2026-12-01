@@ -1,0 +1,888 @@
+[
+ {
+  "slug": "office",
+  "title": "בוקר במשרד",
+  "type": "calc",
+  "audience": "biz",
+  "min_guests": 10,
+  "kids": false,
+  "tagline": "ישיבות, הדרכות וימי צוות",
+  "description": "כריכי קרואסון, כריכונים ומיני קישים, לצד ירקות, סלט ומגש פירות. מגיע מסודר על מגשים, מוכן להגשה.",
+  "images": [
+   2,
+   1,
+   105
+  ],
+  "source": "הרכבה לדוגמה, לבירור",
+  "rows": [
+   {
+    "dish": 2,
+    "mode": "pieces",
+    "value": 0.6,
+    "for": "adults"
+   },
+   {
+    "dish": 61,
+    "mode": "pieces",
+    "value": 0.8,
+    "for": "adults"
+   },
+   {
+    "dish": 1,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   },
+   {
+    "dish": 42,
+    "mode": "ratio",
+    "value": 15,
+    "for": "adults"
+   },
+   {
+    "dish": 47,
+    "mode": "ratio",
+    "value": 10,
+    "for": "adults"
+   },
+   {
+    "dish": 105,
+    "mode": "ratio",
+    "value": 22,
+    "for": "adults"
+   },
+   {
+    "dish": 102,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   }
+  ]
+ },
+ {
+  "slug": "lunch",
+  "title": "ישיבת צהריים",
+  "type": "calc",
+  "audience": "biz",
+  "min_guests": 12,
+  "kids": false,
+  "tagline": "ארוחה קלה ומשביעה בין פגישות",
+  "description": "פסטה, קישים חמים ומגש אנטיפסטי עם פוקצ׳ות טריות, ובראוניז לקינוח.",
+  "images": [
+   17,
+   73,
+   27
+  ],
+  "source": "הרכבה לדוגמה, לבירור",
+  "rows": [
+   {
+    "dish": 17,
+    "mode": "ratio",
+    "value": 21,
+    "for": "adults"
+   },
+   {
+    "dish": 73,
+    "mode": "ratio",
+    "value": 17,
+    "for": "adults"
+   },
+   {
+    "dish": 72,
+    "mode": "ratio",
+    "value": 20,
+    "for": "adults"
+   },
+   {
+    "dish": 47,
+    "mode": "ratio",
+    "value": 10,
+    "for": "adults"
+   },
+   {
+    "dish": 27,
+    "mode": "ratio",
+    "value": 18,
+    "for": "adults"
+   },
+   {
+    "dish": 56,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   },
+   {
+    "dish": 101,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   }
+  ]
+ },
+ {
+  "slug": "brit",
+  "title": "ברית ובר מצווה",
+  "type": "calc",
+  "audience": "family",
+  "min_guests": 30,
+  "kids": true,
+  "tagline": "שולחן אירוח מלא לשמחה",
+  "description": "שולחן סלטים גדול, ראפים, בייגלים ולחמי מחמצת עם ממרחים, קישים, פסטה ותפוח אדמה מוקרם, אנטיפסטי ובר מתוקים. לילדים: פסטה, פוקצ׳ות, פלטת ירקות ומתוקים.",
+  "images": [
+   52,
+   63,
+   95
+  ],
+  "source": "לפי הצעות מחיר PQ26CB000554 ו-PQ26CB000556 (ברית, 80 מבוגרים ו-20 ילדים)",
+  "rows": [
+   {
+    "dish": 52,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 43,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 44,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 49,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 26,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 63,
+    "mode": "pieces",
+    "value": 0.8,
+    "for": "adults"
+   },
+   {
+    "dish": 59,
+    "mode": "pieces",
+    "value": 0.5,
+    "for": "adults"
+   },
+   {
+    "dish": 57,
+    "mode": "ratio",
+    "value": 27,
+    "for": "adults"
+   },
+   {
+    "dish": 55,
+    "mode": "ratio",
+    "value": 20,
+    "for": "adults"
+   },
+   {
+    "dish": 73,
+    "mode": "ratio",
+    "value": 16,
+    "for": "adults"
+   },
+   {
+    "dish": 72,
+    "mode": "ratio",
+    "value": 16,
+    "for": "adults"
+   },
+   {
+    "dish": 17,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 18,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 19,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 27,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 95,
+    "mode": "pieces",
+    "value": 1.5,
+    "for": "adults"
+   },
+   {
+    "dish": 97,
+    "mode": "pieces",
+    "value": 0.4,
+    "for": "adults"
+   },
+   {
+    "dish": 159,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 42,
+    "mode": "ratio",
+    "value": 20,
+    "for": "kids"
+   },
+   {
+    "dish": 56,
+    "mode": "pieces",
+    "value": 1,
+    "for": "kids"
+   },
+   {
+    "dish": 16,
+    "mode": "ratio",
+    "value": 20,
+    "for": "kids"
+   },
+   {
+    "dish": 95,
+    "mode": "pieces",
+    "value": 2,
+    "for": "kids"
+   }
+  ]
+ },
+ {
+  "slug": "bat-mitzvah",
+  "title": "בת מצווה",
+  "type": "calc",
+  "audience": "family",
+  "min_guests": 30,
+  "kids": false,
+  "tagline": "בופה חם ומשביע לחגיגה",
+  "description": "קישים בשלושה טעמים, פוקצ׳ות, מגש ממרחים, נודלס מוקפץ, תפוח אדמה מוקרם, צ׳יפס אפוי ואנטיפסטי. מגיע חם ומסודר בכלי הגשה.",
+  "images": [
+   74,
+   56,
+   20
+  ],
+  "source": "לפי הצעת מחיר PQ26CB000564 (תוספות לבת מצווה); מספר האורחים בהצעה לא צוין והוערך ב-75–80",
+  "rows": [
+   {
+    "dish": 72,
+    "mode": "ratio",
+    "value": 25,
+    "for": "adults"
+   },
+   {
+    "dish": 76,
+    "mode": "ratio",
+    "value": 25,
+    "for": "adults"
+   },
+   {
+    "dish": 74,
+    "mode": "ratio",
+    "value": 25,
+    "for": "adults"
+   },
+   {
+    "dish": 55,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 56,
+    "mode": "pieces",
+    "value": 0.5,
+    "for": "adults"
+   },
+   {
+    "dish": 20,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 19,
+    "mode": "ratio",
+    "value": 80,
+    "for": "adults"
+   },
+   {
+    "dish": 900,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 27,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   }
+  ]
+ },
+ {
+  "slug": "kiddush",
+  "title": "קידוש ואזכרה",
+  "type": "calc",
+  "audience": "family",
+  "min_guests": 30,
+  "kids": false,
+  "tagline": "אירוח מכובד בבית הכנסת, בבית או בבית העלמין",
+  "description": "סלטים, פלטת ירקות, כריכונים וראפים, פוקצ׳ות וקישים, ולסיום מאפים, עוגות ומגש פירות.",
+  "images": [
+   61,
+   63,
+   105
+  ],
+  "source": "לפי הצעת מחיר PQ25CB000846 (אזכרה, 120 איש)",
+  "rows": [
+   {
+    "dish": 52,
+    "mode": "ratio",
+    "value": 60,
+    "for": "adults"
+   },
+   {
+    "dish": 44,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 50,
+    "mode": "ratio",
+    "value": 40,
+    "for": "adults"
+   },
+   {
+    "dish": 42,
+    "mode": "ratio",
+    "value": 60,
+    "for": "adults"
+   },
+   {
+    "dish": 61,
+    "mode": "pieces",
+    "value": 1.2,
+    "for": "adults"
+   },
+   {
+    "dish": 63,
+    "mode": "pieces",
+    "value": 1.2,
+    "for": "adults"
+   },
+   {
+    "dish": 56,
+    "mode": "pieces",
+    "value": 1.2,
+    "for": "adults"
+   },
+   {
+    "dish": 73,
+    "mode": "ratio",
+    "value": 17,
+    "for": "adults"
+   },
+   {
+    "dish": 72,
+    "mode": "ratio",
+    "value": 17,
+    "for": "adults"
+   },
+   {
+    "dish": 1,
+    "mode": "pieces",
+    "value": 0.33,
+    "for": "adults"
+   },
+   {
+    "dish": 105,
+    "mode": "ratio",
+    "value": 30,
+    "for": "adults"
+   },
+   {
+    "dish": 102,
+    "mode": "pieces",
+    "value": 0.8,
+    "for": "adults"
+   },
+   {
+    "dish": 159,
+    "mode": "ratio",
+    "value": 24,
+    "for": "adults"
+   },
+   {
+    "dish": 141,
+    "mode": "ratio",
+    "value": 24,
+    "for": "adults"
+   }
+  ]
+ },
+ {
+  "slug": "sweet",
+  "title": "מתוקים לאירוע",
+  "type": "calc",
+  "audience": "both",
+  "min_guests": 15,
+  "kids": false,
+  "tagline": "ימי הולדת, הרמות כוסית והפסקות",
+  "description": "שוטים מתוקים, פטיפורים, מיני מאפינס ופחזניות, עם מגש פירות צבעוני.",
+  "images": [
+   95,
+   94,
+   96
+  ],
+  "source": "הרכבה לדוגמה, לבירור",
+  "rows": [
+   {
+    "dish": 94,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   },
+   {
+    "dish": 95,
+    "mode": "pieces",
+    "value": 1.5,
+    "for": "adults"
+   },
+   {
+    "dish": 96,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   },
+   {
+    "dish": 97,
+    "mode": "pieces",
+    "value": 1,
+    "for": "adults"
+   },
+   {
+    "dish": 105,
+    "mode": "ratio",
+    "value": 22,
+    "for": "adults"
+   }
+  ]
+ },
+ {
+  "slug": "green",
+  "title": "בריא וטבעוני",
+  "type": "calc",
+  "audience": "both",
+  "min_guests": 15,
+  "kids": false,
+  "tagline": "כולו טבעוני, קליל ומשביע",
+  "description": "שוטים של קינואה, סלט עדשים שחורות ובורגול מתקתק, אנטיפסטי ושעועית אסייתית, ופירות.",
+  "images": [
+   26,
+   23,
+   27
+  ],
+  "source": "הרכבה לדוגמה, לבירור",
+  "rows": [
+   {
+    "dish": 5,
+    "mode": "pieces",
+    "value": 0.5,
+    "for": "adults"
+   },
+   {
+    "dish": 23,
+    "mode": "ratio",
+    "value": 22,
+    "for": "adults"
+   },
+   {
+    "dish": 25,
+    "mode": "ratio",
+    "value": 22,
+    "for": "adults"
+   },
+   {
+    "dish": 27,
+    "mode": "ratio",
+    "value": 18,
+    "for": "adults"
+   },
+   {
+    "dish": 28,
+    "mode": "ratio",
+    "value": 20,
+    "for": "adults"
+   },
+   {
+    "dish": 105,
+    "mode": "ratio",
+    "value": 22,
+    "for": "adults"
+   }
+  ]
+ },
+ {
+  "slug": "shabbat-meat",
+  "title": "סעודת שבת בשרית",
+  "type": "choice",
+  "audience": "family",
+  "min_guests": 20,
+  "kids": false,
+  "tagline": "סעודת שבת מלאה, כשרות בד״ץ בית יוסף",
+  "description": "לחמניה קלועה לכל סועד, מטבלים, סלטים חיים ומבושלים, סלטים ירוקים, דגים ועיקריות. בוחרים את המנות, ואנחנו חוזרים עם הצעת מחיר.",
+  "images": [
+   "placeholder.jpg"
+  ],
+  "source": "לפי התפריט \"סעודת שבת בשרי\" (PDF)",
+  "groups": [
+   {
+    "title": "פתיחה",
+    "pick": 0,
+    "options": [
+     {
+      "name": "לחמניה קלועה",
+      "note": "לכל סועד"
+     }
+    ]
+   },
+   {
+    "title": "מטבלים",
+    "pick": 3,
+    "options": [
+     {
+      "name": "חומוס ביתי",
+      "note": "בליווי גרגרי חומוס"
+     },
+     {
+      "name": "טחינה",
+      "note": "עם עשבי תיבול"
+     },
+     {
+      "name": "לבנה ירוקה",
+      "note": "עם עשבי תיבול"
+     },
+     {
+      "name": "פסטו",
+      "note": ""
+     },
+     {
+      "name": "טפנד זיתים",
+      "note": ""
+     },
+     {
+      "name": "עגבניות מיובשות",
+      "note": ""
+     },
+     {
+      "name": "צ׳ימיצ׳ורי",
+      "note": ""
+     },
+     {
+      "name": "לימון כבוש",
+      "note": ""
+     },
+     {
+      "name": "צ׳יפוטלה",
+      "note": ""
+     },
+     {
+      "name": "חלפניו ופלפלים",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "title": "סלטים חיים ומבושלים",
+    "pick": 3,
+    "options": [
+     {
+      "name": "חציל קלוי על האש",
+      "note": "בשמן זית ופטרוזיליה"
+     },
+     {
+      "name": "חציל פיקנטי",
+      "note": "בליווי ירקות קצוצים, פטרוזיליה ושום"
+     },
+     {
+      "name": "סלט סלק מבושל בלימון",
+      "note": ""
+     },
+     {
+      "name": "סלט סלק חי או מבושל",
+      "note": ""
+     },
+     {
+      "name": "סלט תפוחי אדמה",
+      "note": "ביצה ומלפפון חמוץ בשמן זית"
+     },
+     {
+      "name": "קוביות ירקות בחמיץ",
+      "note": "עלי דפנה, נגיעות עמבה ופלפל אנגלי"
+     },
+     {
+      "name": "גזר טרי מגורד",
+      "note": "עם שום וכוסברה"
+     },
+     {
+      "name": "גזר מבושל בנוסח מרוקאי",
+      "note": ""
+     },
+     {
+      "name": "מטבוחה ביתית",
+      "note": ""
+     },
+     {
+      "name": "קוביות בטטה",
+      "note": "בסילאן ואגוזים"
+     },
+     {
+      "name": "תירס עם פטריות במיונז",
+      "note": ""
+     },
+     {
+      "name": "קולסלאו",
+      "note": ""
+     },
+     {
+      "name": "סלט מלפפונים",
+      "note": "בשמיר וחומץ"
+     }
+    ]
+   },
+   {
+    "title": "סלטים ירוקים ורעננים",
+    "pick": 0,
+    "options": [
+     {
+      "name": "סלט ישראלי",
+      "note": "ירקות טריים עם פירות יבשים ותיבול"
+     },
+     {
+      "name": "סלט עגבניות שרי וחסה",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "title": "דגים",
+    "pick": 2,
+    "options": [
+     {
+      "name": "דג סלמון",
+      "note": "משולב עם אנטיפסטי בתיבול ירק ושמן זית"
+     },
+     {
+      "name": "דג אמנון (מושט)",
+      "note": "מטוגן או אפוי"
+     },
+     {
+      "name": "קציצות דג",
+      "note": "ברוטב איטלקי אדום"
+     },
+     {
+      "name": "גפילטע פיש",
+      "note": "בתוספת גזר"
+     }
+    ]
+   },
+   {
+    "title": "עיקריות",
+    "pick": 2,
+    "options": [
+     {
+      "name": "שיפודי קבבונים",
+      "note": "בשר טרי בתוספת צנוברים"
+     },
+     {
+      "name": "חזה עוף",
+      "note": "במרינדה וירק"
+     },
+     {
+      "name": "שניצל עוף",
+      "note": "מטוגן או אפוי בפירורי לחם, שומשום ועשבי תיבול"
+     },
+     {
+      "name": "צלי בקר או אסאדו",
+      "note": "בפטריות ויין, או בליווי ארטישוק ירושלמי"
+     },
+     {
+      "name": "פרגיות",
+      "note": "צלויות בתיבול עדין"
+     },
+     {
+      "name": "כרעיים עוף",
+      "note": "בתיבול מעודן"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "simcha-meat",
+  "title": "תפריט בשרי לכל שמחה",
+  "type": "choice",
+  "audience": "family",
+  "min_guests": 30,
+  "kids": false,
+  "tagline": "בר לחמים, סלטים, תוספות ועיקריות",
+  "description": "בר לחמים עשיר, ארבעה סלטים ירוקים, שתי תוספות ושתי עיקריות לבחירה. בוחרים את המנות, ואנחנו חוזרים עם הצעת מחיר.",
+  "images": [
+   "placeholder.jpg"
+  ],
+  "source": "לפי התפריט \"תפריט לכל שמחה: בשרי\" (PDF)",
+  "groups": [
+   {
+    "title": "בר לחמים עשיר",
+    "pick": 0,
+    "options": [
+     {
+      "name": "לחמי מחמצת",
+      "note": "אגוזים, זיתים, חמוציות או צרפתי"
+     },
+     {
+      "name": "לחמניות ביס",
+      "note": "דגנים, כפרית או בהירה"
+     },
+     {
+      "name": "פוקצ׳ות משודרגות",
+      "note": "עם אנטיפסטי ותיבול"
+     },
+     {
+      "name": "מגוון מטבלים",
+      "note": "טפנדים, פסטו, זיתים, עגבניות, צ׳ימיצ׳ורי, חלפניו ועוד"
+     }
+    ]
+   },
+   {
+    "title": "סלטים ירוקים ורעננים",
+    "pick": 4,
+    "options": [
+     {
+      "name": "סלט ישראלי",
+      "note": "ירקות טריים עם פירות יבשים ותיבול"
+     },
+     {
+      "name": "סלט ירוק",
+      "note": "בתוספת אגוזי פקאן וחמוציות"
+     },
+     {
+      "name": "סלט גזר מתקתק",
+      "note": "בשילוב חסה וחמוציות"
+     },
+     {
+      "name": "סלט עלים בריאות",
+      "note": "חסה צעירה ועלי בייבי עם פקאנים"
+     },
+     {
+      "name": "סלט עגבניות שרי וחסה",
+      "note": ""
+     },
+     {
+      "name": "סלט כרוב לבן",
+      "note": "עם נגיעות גזר"
+     },
+     {
+      "name": "סלט כרוב סגול",
+      "note": "עם פלחי פירות הדר"
+     }
+    ]
+   },
+   {
+    "title": "תוספות",
+    "pick": 2,
+    "options": [
+     {
+      "name": "אורז",
+      "note": "שמיר, גזר או שקדים וצימוקים"
+     },
+     {
+      "name": "פסטה",
+      "note": "עגבניות, או בולונז עם בשר קצוץ"
+     },
+     {
+      "name": "תפוחי אדמה",
+      "note": "הום פרייז או נגיעות בטטה"
+     },
+     {
+      "name": "נודלס",
+      "note": "בסגנון סיני עם רצועות חזה וירקות מאודים"
+     },
+     {
+      "name": "מג׳דרה",
+      "note": "עם עדשים ועשבי תיבול"
+     },
+     {
+      "name": "בורגול",
+      "note": "בתוספת חמוציות ואגוזים"
+     },
+     {
+      "name": "קוסקוס",
+      "note": "במופע מתוק או ברוטב ירקות"
+     },
+     {
+      "name": "קינואה",
+      "note": "משולבת עם קוביות בטטה ובצל"
+     }
+    ]
+   },
+   {
+    "title": "עיקריות",
+    "pick": 2,
+    "options": [
+     {
+      "name": "שיפודי קבבונים",
+      "note": "בשר טרי בתוספת צנוברים"
+     },
+     {
+      "name": "חזה עוף",
+      "note": "במרינדה וירק"
+     },
+     {
+      "name": "שניצל עוף",
+      "note": "מטוגן או אפוי בפירורי לחם, שומשום ועשבי תיבול"
+     },
+     {
+      "name": "צלי בקר",
+      "note": "צלוי בתנור ברוטב קלאסי"
+     },
+     {
+      "name": "נתחי אסאדו",
+      "note": "צלויים בתנור בליווי ארטישוק ירושלמי"
+     },
+     {
+      "name": "פרגיות",
+      "note": "צלויות בתיבול עדין"
+     },
+     {
+      "name": "כרעיים עוף",
+      "note": "בתיבול מעודן"
+     }
+    ]
+   }
+  ]
+ }
+]

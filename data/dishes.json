@@ -1,0 +1,2268 @@
+[
+ {
+  "id": 0,
+  "name": "קנאפס",
+  "categories": [
+   "פינגר פוד",
+   "כריכונים וטורטיות"
+  ],
+  "description": "ברוסקטות דגנים במגוון טעמים: קרם גבינת עיזים על סלמון מעושן, גבינת שמנת שום שמיר וחביתת ירק, סלט ביצים ופסטו צנוברים, אבוקדו ואנטיפסטי וסלט טונה ופלפלים קלויים. 12 יחידות במגש.",
+  "price": 90.0,
+  "unit_kind": "units",
+  "capacity": 12,
+  "unit_label": "12 יח׳ במגש",
+  "image": "d0.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 1,
+  "name": "מיני קישים",
+  "categories": [
+   "פינגר פוד",
+   "קישים ולזניות"
+  ],
+  "description": "מיני קישים קריספים במילויי גבינה ופטריות, בטטה קלויה וצנוברים, אנטיפסטי ושמן זית, בצל, ברוקולי ותרד. 20 יחידות במגש",
+  "price": 150.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d1.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 2,
+  "name": "כריכי קרואסון",
+  "categories": [
+   "פינגר פוד",
+   "כריכונים וטורטיות"
+  ],
+  "description": "קוראסונים אישיים במילויי גבינות רכות, גבינות קשות, סלט ביצים על מצע חסה, טונה ומתבל זיתים. 20 יחידות במגש.",
+  "price": 240.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d2.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 3,
+  "name": "שוט בורגול ושרי",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "כוס אישית של בורגול בשמן זית ולימון בתוספת עגבניות שרי טריות ועשבי תיבול. מחיר ליחידה.",
+  "price": 14.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d3.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 4,
+  "name": "שוט בורגול מתקתק",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "כוס אישית של בורגול בתוספת שבבי אגוזי מלך, שקדים וחמוציות. מחיר ליחידה.",
+  "price": 14.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d4.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 5,
+  "name": "שוט קינואה",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "כוס אישית של סלט קינואה עם בטטה קלויה, חמוציות ועשבי תיבול. מחיר ליחידה.",
+  "price": 14.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d5.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 6,
+  "name": "מגש מעידות",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "ירקות אפויים בציפוי פריך: קישואים, חצילים, גזר, בטטה, טבעות בצל, ותפו\"א. מעדן שלא תפסיקו לאכול. מתאים ל30 איש.",
+  "price": 280.0,
+  "unit_kind": "serves",
+  "capacity": 30,
+  "unit_label": "ל-30 איש",
+  "image": "d6.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 7,
+  "name": "קרוסטיני סלמון",
+  "categories": [
+   "פינגר פוד",
+   "כריכונים וטורטיות"
+  ],
+  "description": "משולשי לחם קסטן כפרי קלוי על מצע גבינות צאן ושמנת, סלמון מעושן, אבוקדו, סלט טונה ובייבי מיקרו אדומים/ ירוקים. 24 במגש.",
+  "price": 230.0,
+  "unit_kind": "units",
+  "capacity": 24,
+  "unit_label": "24 יח׳ במגש",
+  "image": "d7.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 8,
+  "name": "קרוסטיני",
+  "categories": [
+   "פינגר פוד"
+  ],
+  "description": "משולשי לחם קסטן כפרי קלוי על מצע גבינות צאן ושמנת, אבוקדו, סלט טונה ובייבי מיקרו אדומים/ ירוקים. 24 במגש.",
+  "price": 230.0,
+  "unit_kind": "units",
+  "capacity": 24,
+  "unit_label": "24 יח׳ במגש",
+  "image": "d8.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 9,
+  "name": "נשיקות מלוחות -חטיף פטריות, תירס וקובה בורגול",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "24 במגש",
+  "price": 160.0,
+  "unit_kind": "units",
+  "capacity": 24,
+  "unit_label": "24 יח׳ במגש",
+  "image": "d9.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 10,
+  "name": "שוט עדשים שחורות",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "כוס אישית של בטטה כתומה, עדשים שחורות, בצל סגול והמון ירוקים, ורוטב משגע של סילאן ובלסמי שהופך את כל העסק לממכר.",
+  "price": 14.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "",
+  "image": "d10.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 11,
+  "name": "טארטלטים",
+  "categories": [
+   "פינגר פוד"
+  ],
+  "description": "טאפאסים מבצק פריך: גבינות שמנת בליטוף פסטו, קרם אבוקדו ובטטה, טונה ונגיעות ממרח עגבניות, טחינה בליווי פטרוזיליה ופלפלים קצוצים ועוד. 24 יחידות במגש.",
+  "price": 170.0,
+  "unit_kind": "units",
+  "capacity": 24,
+  "unit_label": "24 יח׳ במגש",
+  "image": "d11.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 12,
+  "name": "שוט בריאות",
+  "categories": [
+   "פינגר פוד",
+   "טבעוני"
+  ],
+  "description": "כוס אישית של מקלות ירקות טריים ורעננים בתוספת רטבים. מחיר ליחידה. בהזמנה מראש!",
+  "price": 14.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d12.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 13,
+  "name": "לחמניות פריקסה",
+  "categories": [
+   "פינגר פוד",
+   "כריכונים וטורטיות"
+  ],
+  "description": "כריכים מלחמניות פריקסה במילויי: טוניסאי, חציל בטחינה ירוקה, ממרח ארטישוק ואנטיפסטי, גבינת שמנת זיתים וחביתת ירק ועוד. 20 במגש. הזמנה של מינימום 2 מגשים, בהזמנה מראש.",
+  "price": 280.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d13.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 14,
+  "name": "פסטה מוקרמת",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "פסטה מוקרמת ברוטב אלפרדו עם פטריות בחמאה. מתאים ל15-18 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d14.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 15,
+  "name": "פסטה ירקות מוקפצים",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "קערת פסטה עם ירקות מוקפצים בשמן זית.. מתאים ל15-18 סועדים",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d15.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 16,
+  "name": "פסטה עגבניות",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "קערת פסטה ברוטב עגבניות מיובשות בשמן זית. מתאימה לילדים. מתאים ל15-18 סועדים",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d16.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 17,
+  "name": "פסטה פסטו",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "פסטה עם רוטב פסטו וצנוברים קלויים. מתאים ל15-18 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d17.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 18,
+  "name": "פסטה רוזה",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "פסטה טרייה ברוטב רוזה: עגבניות אדמדמות עסיסיות ברוטב שמנת נימוח מפנק. מתאים ל15-18 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d18.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 19,
+  "name": "תפוח אדמה מוקרם",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "נגיסי תפוחי אדמה קריספיים בתיבול קרם שמנת אלפרדו ועשבי תיבול. מתאים ל15-18 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d19.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 20,
+  "name": "נודלס מוקפץ",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה",
+   "עולם"
+  ],
+  "description": "מוקפץ צמחוני עם אטריות ביצים ומגוון רחב של ירקות וסויה. מתאים ל18-20 איש.",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "ל-18–20 איש",
+  "image": "d20.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 21,
+  "name": "תפוחי אדמה בשמן זית",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה",
+   "טבעוני"
+  ],
+  "description": "תפוחי אדמה חתוכים לפלחים קלויים בשמן זית ועשבי תיבול. מתאים ל18-20 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "ל-18–20 איש",
+  "image": "d21.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 22,
+  "name": "הום פרייז",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "תפוח אדמה קריספי מוקפץ ברוטב חמאה וצ׳ילי. מתאים ל18-20 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "ל-18–20 איש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 23,
+  "name": "סלט עדשים שחורות",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "בטטה כתומה, עדשים שחורות, בצל סגול והמון ירוקים, ורוטב משגע של סילאן ובלסמי שהופך את כל העסק לממכר. מתאים ל22-25 איש.",
+  "price": 180.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d23.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 24,
+  "name": "סלט פסטה קרה",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "פסטה טרייה בתוספת עגבניות שרי, פלפל קלוי, בצל ירוק, בצל סגו ופטרוזיליה. מתאים ל18-20 איש.",
+  "price": 180.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "ל-18–20 איש",
+  "image": "d24.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 25,
+  "name": "בורגול מתקתק",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "קערת בורגול בתוספת שבבי אגוזי מלך, שקדים וחמוציות. מתאים ל22-25 איש.",
+  "price": 180.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d25.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 26,
+  "name": "סלט קינואה ובטטה",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "קערת סלט קינואה עם בטטה כתומה קלויה, חמוציות ועשבי תיבול. מתאים ל22-25 איש.",
+  "price": 180.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d26.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 27,
+  "name": "מגש אנטיפסטי",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "מבחר ירקות קלויים בתנור, מתובלים בשמן זית ועשבי תיבול. בטטה, חציל, תפו\"א, בצל, שום, גזר ועוד. מתאים ל18-20 איש",
+  "price": 250.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "ל-18–20 איש",
+  "image": "d27.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 28,
+  "name": "שעועית אסייתית",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "שעועית מוקפצת ברוטב אסייתי עם שומשום. מתאים ל16-18 איש",
+  "price": 150.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "ל-16–18 איש",
+  "image": "d28.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 29,
+  "name": "מגש חומוס ביתי",
+  "categories": [
+   "טבעוני",
+   "עולם"
+  ],
+  "description": "חומוס ביתי בתוספת פולי חומוס, פטריות ובצל מטוגנים על מצע פטרוזיליה טרייה. מתאים ל15 איש",
+  "price": 180.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15 איש",
+  "image": "d29.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 37,
+  "name": "אורז וגזר",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "אורז לבן ורך מתאים כתוספת מוגש עם גזר מתאים ל22-25 איש.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d37.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 38,
+  "name": "אורז",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "אורז לבן ורך מתאים כתוספת מוגש עם צימוקים ושקדים מתאים ל22-25 איש",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d38.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 39,
+  "name": "מג׳רדה",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "תוספת קלילה ונעימה של אורז עם בצל מטוגן ועדשים ירקות / כתומות מתאים ל22-25 איש",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d39.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 41,
+  "name": "שווארמה צמחית",
+  "categories": [
+   "טבעוני"
+  ],
+  "description": "שווארמה צמחית מוקפצת עם ירקות מאודים מתאים ל15-17 איש",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–17 איש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 42,
+  "name": "פלטת ירקות",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "מבחר ירקות טריים וצבעוניים עם זיתים מתובלים, פטריות טריות ומטבלים. מתאים ל17-15 איש.",
+  "price": 120.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–17 איש",
+  "image": "d42.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 43,
+  "name": "סלט עגבניות שרי",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט עם חסה, עלי בייבי, מלפפון, שרי, בצל סגול, זיתים שחורים, פסטו, צנוברים וגבינת פטה. מתובל במיץ לימון ושמן זית.",
+  "price": 95.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 44,
+  "name": "סלט ירוק",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט עם חסות צעירות בשלושה צבעים, תפוחי עץ, פקאן סיני מסוכר, חמוציות ורוטב הדרים.",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d44.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 45,
+  "name": "סלט גזר",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט גזר קצוץ דק, גמבה אדומה, בצל ירוק, עלי בייבי, חמוציות ברוטב סויה, לימון, טריאקי ותבלינים.",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d45.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 46,
+  "name": "סלט ישראלי",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט עם חסות בשלושה צבעים, כרוב לבן וסגול, זיתים, ירקות טריים וצבעונים מתובל בשמן זית ולימון.",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d46.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 47,
+  "name": "סלט יווני",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט עם חסה, עלי בייבי, מלפפון, שרי, בצל סגול, זיתים שחורים, בולגרית,צנוברים מתובל במיץ לימון ושמן זית.",
+  "price": 95.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d47.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 48,
+  "name": "סלט ניסואז",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט עם מגוון ירקות טריים, חסות ב2-3 צבעים, תפו\"א, ביצה קשה, טונה בשמן/ במים, שעועית ואנטיפסטי.",
+  "price": 110.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 49,
+  "name": "סלט כרוב סגול",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט כרוב סגול בתיבול אסייתי, עם פלחי פרי הדר, פרי העונה כתום נוסף, בצל ירוק, עליי בייבי וחמוציות.",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d49.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 50,
+  "name": "סלט כרוב אסייתי",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט כרוב לבן קצוץ, בתוספת עלי סלרי, שומשום קלוי, פטרוזליה בתיבול אסייתי.",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d50.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 51,
+  "name": "סלט עלים",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט עלים: חסה אלון (מסולסלת צבעונית), חסה ערבית, חסה, עלי בייבי, לבבות דקל, בצל סגול/בצל לבן ברוטב מיושום.",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d51.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 52,
+  "name": "סלט אורגנטו בטטה",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "בטטה קריספי צ'יפס בטטה דק דק, אגוזים, צנוברים, פטריות על בסיס סלט עלי בייבי וברוטב ויניגרט מרענן.",
+  "price": 95.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d52.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 53,
+  "name": "סלט שורשי העונה",
+  "categories": [
+   "ירקות וסלטים"
+  ],
+  "description": "קערת סלט גזר, צנון, סלק, שורש פטרוזיליה, סלרי ועלים בתוספת עלי רוקט ברוטב הדרים וסויה עם נגיעות חומץ",
+  "price": 85.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "קערה",
+  "image": "d53.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 54,
+  "name": "מגש מיקס גבינות",
+  "categories": [
+   "גבינות, לחמים וממרחים"
+  ],
+  "description": "מגוון עשיר של גבינות בוטיק - צפתית, בייבי מוצרלה, צפתית, פרומעז, מהעז ועוד. לצד ממרחים - פסטו, עגבניות מיובשות, טפנד זיתי קלמטה וסלסלת שרי. מתאים ל18-20 איש. מתאים ל10 איש",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "ל-18–20 איש",
+  "image": "d54.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 55,
+  "name": "מגש 4 ממרחים",
+  "categories": [
+   "גבינות, לחמים וממרחים"
+  ],
+  "description": "ארבע ממרחים טבעיים וטעימים לבחירה: פסטו צנוברים / עגבניות בשמן זית / לימון כבוש / טפנד זיתים / מיושום / איולי חרדל דיז'ון / סלט טונה / סלט אבוקדו / גבינת שום שמיר / גבינת זיתים / גבינת שמנת. מחיר למגש המחולק ל4 תאים.",
+  "price": 120.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "",
+  "image": "d55.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 56,
+  "name": "פוקצ׳ות",
+  "categories": [
+   "גבינות, לחמים וממרחים"
+  ],
+  "description": "פוקצ'ה טרייה ופריכה בתוספות של אנטיפסטי, גבינות, זעתר, זיתים, בצל מטוגן. חתוך ומסודר במגשים. 24 יחידות במגש.",
+  "price": 105.0,
+  "unit_kind": "units",
+  "capacity": 24,
+  "unit_label": "24 יח׳ במגש",
+  "image": "d56.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 57,
+  "name": "לחמי מחמצת",
+  "categories": [
+   "גבינות, לחמים וממרחים"
+  ],
+  "description": "לחמי מחמצת פריכים מבפנים, קראנצים מבחוץ ומזינים. במגוון תוספות: חמוציות / תמרים / אגוזים / זיתי קלמנטה. מחיר לכיכר לחם פרוס ל12.",
+  "price": 40.0,
+  "unit_kind": "serves",
+  "capacity": 12,
+  "unit_label": "12 פרוסות",
+  "image": "d57.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 58,
+  "name": "לחם כפרי",
+  "categories": [
+   "גבינות, לחמים וממרחים"
+  ],
+  "description": "לחם כפרי פריך וטעים. מתאים לכל ארוחה. בטעמים: טבעי / אגוזים / זיתי קלמטה. מחיר לכיכר לחם פרוס ל22.",
+  "price": 35.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "22 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 59,
+  "name": "בייגלס",
+  "categories": [
+   "גבינות, לחמים וממרחים"
+  ],
+  "description": "מיני בייגלים משביעים וששגוניים. מבחר טעמים: שומשום / קצח / שיפון. 20 יחידות במגש.",
+  "price": 120.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 60,
+  "name": "לחמניות ביס",
+  "categories": [
+   "כריכונים וטורטיות"
+  ],
+  "description": "לחמניות ביס אישיות ופריכות במגוון מילויים: גבינות קשות, גבינות שמנת, סלט טונה, סלט ביצים, ביצה קשה, חביתות ירק ואבוקדו. ומגוון ממרחים: פסטו צנוברים, צ'יפוטלה, עגבניות בשמן זית, לימון כבוש, טפנד זיתים, ממרח ארטישוק ועוד. בתוספת עגבנייה, מלפפון, חסה, עלי ביבי, פלפל קלוי ועוד. כמות: 10 כריכים",
+  "price": 140.0,
+  "unit_kind": "units",
+  "capacity": 10,
+  "unit_label": "10 יח׳ במגש",
+  "image": "d60.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 61,
+  "name": "כריכונים קלאסי",
+  "categories": [
+   "כריכונים וטורטיות"
+  ],
+  "description": "מגוון סוגי לחמים: באגט, ג'בטה כפרית, ג׳בטה לבנה, דגנים ולחם קסטן. מגוון מילויים: גבינות קשות, גבינות שמנת, סלט טונה, סלט ביצים, ביצה קשה, חביתות ירק ואבוקדו. ומגוון ממרחים: פסטו צנוברים, צ'יפוטלה, עגבניות בשמן זית, לימון כבוש, טפנד זיתים, ממרח ארטישוק ועוד. בתוספת עגבנייה, מלפפון, חסה, עלי ביבי, פלפל קלוי ועוד. כמות: 20 יחידות",
+  "price": 130.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d61.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 62,
+  "name": "כריכוני משולשים, חלבי/טבעוני",
+  "categories": [
+   "כריכונים וטורטיות"
+  ],
+  "description": "לחם קסטן מקמח מלא בתוספת גרעינים ואגוזים במגוון מילויים: גבינות קשות, גבינות שמנת, סלט טונה, סלט ביצים, ביצה קשה, חביתות ירק ואבוקדו , או במילויים בשריים: נקניקי איכות/רוסטביף/קורנביף/חזה עוף/ שניצל. ומגוון ממרחים: פסטו צנוברים, צ'יפוטלה, עגבניות בשמן זית, לימון כבוש, טפנד זיתים, ממרח ארטישוק ועוד. בתוספת עגבנייה, מלפפון, חסה, עלי ביבי, פלפל קלוי ועוד. כמות: 14 משולשים.",
+  "price": 135.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 63,
+  "name": "מגש ראפים/טורטיות",
+  "categories": [
+   "כריכונים וטורטיות"
+  ],
+  "description": "טורטיה לבנה / ירוקה מגולגלת בחיתוך סושי בטעמים: טונה, סלט ביצים, חביתת ירק. כמות: 24 יחידות",
+  "price": 160.0,
+  "unit_kind": "units",
+  "capacity": 24,
+  "unit_label": "24 יח׳ במגש",
+  "image": "d63.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 64,
+  "name": "בייגל טוסט",
+  "categories": [
+   "כריכונים וטורטיות"
+  ],
+  "description": "בייגל קלאסי במילוי גבינת שמנת, צהובה וממרחים. מגיע חם ונימוך. 20 חצאים",
+  "price": 160.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d64.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 70,
+  "name": "לזניה",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "דפי פסטה המכיל גבינה ורוטב, לצד ראגו. חמה ועסיסית. ארבעה טעמים לבחירה: פטריות / חציל / בטטה / עגבניות מתאים ל15-18 איש",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–18 איש",
+  "image": "d70.jpg",
+  "image_source": "ai",
+  "available": true
+ },
+ {
+  "id": 71,
+  "name": "קיש פטריות",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "קיש פטריות מוקפצות עם רויאל שמנת מתוקה וגבינות על בסיס בצק פריך. מגיע חם ופרוס ל10 משולשים. קוטר 20. אפשרות לטבעוני / ללא גלוטן",
+  "price": 82.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "10 פרוסות",
+  "image": "d71.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 72,
+  "name": "קיש בטטה קלויה",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "קיש בטטה בשמן זית עם רויאל שמנת מתוקה גבינות ופרמז'ן על בסיס בצק פריך. מגיע חם ופרוס ל10 משולשים. קוטר 20. אפשרות לטבעוני / ללא גלוטן",
+  "price": 82.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "10 פרוסות",
+  "image": "d72.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 73,
+  "name": "קיש ברוקולי",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "קיש ברוקולי עם רויאל שמנת מתוקה גבינת פטה ומוצרלה על בסיס בצק פריך. מגיע חם ופרוס ל10 משולשים. קוטר 20.",
+  "price": 92.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "10 פרוסות",
+  "image": "d73.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 74,
+  "name": "קיש גבינות וזיתים",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "קיש מיקס גבינות וזיתי קלמטה עם רויאל שמנת מתוקה גבינת פטה ומוצרלה על בסיס בצק פריך. מגיע חם ופרוס ל10 משולשים. קוטר 20.",
+  "price": 92.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "10 פרוסות",
+  "image": "d74.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 75,
+  "name": "קיש תרד",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "קיש תרד עם רויאל שמנת מתוקה גבינת פטה ומוצרלה על בסיס בצק פריך. מגיע חם ופרוס ל10 משולשים. קוטר 20.",
+  "price": 82.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "10 פרוסות",
+  "image": "d75.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 76,
+  "name": "קיש בצל",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "קיש בצל קלוי עם רויאל שמנת מתוקה גבינת פטה ומוצרלה על בסיס בצק פריך. מגיע חם ופרוס ל10 משולשים. קוטר 20.",
+  "price": 82.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "10 פרוסות",
+  "image": "d76.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 77,
+  "name": "קנלוני",
+  "categories": [
+   "קישים ולזניות"
+  ],
+  "description": "צינורות פסטה ברוטב בשמל אפוי בתנור עם עשבי תיבול. במילוי: תרד / בטטה ומוצרלה / גבינות/ עגבניות/ פטריות. מתאים ל15 איש",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15 איש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 78,
+  "name": "כתום בטטה",
+  "categories": [
+   "מרקים"
+  ],
+  "description": "בריא וטעים! מרק ירקות כתומים עם גזר, דלעת ובטטה בליווי גרעיני דלעת קלויים ואגוזים",
+  "price": 15.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d78.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 79,
+  "name": "מרק אפונה",
+  "categories": [
+   "מרקים"
+  ],
+  "description": "מרק אפונה ירוקה טרייה קרמי ועשיר",
+  "price": 15.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d79.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 80,
+  "name": "ירקות",
+  "categories": [
+   "מרקים"
+  ],
+  "description": "מגוון ירקות שורש בריאים ומרעננים מתאים כתוספת חמה ומגוונת",
+  "price": 15.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 81,
+  "name": "קטניות",
+  "categories": [
+   "מרקים"
+  ],
+  "description": "מרק קטניות עשיר בליווי גריסים",
+  "price": 15.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d81.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 82,
+  "name": "כתום מוקרם",
+  "categories": [
+   "מרקים"
+  ],
+  "description": "בריא וטעים! מרק ירקות כתומים עם גזר, דלעת ובטטה בתוספת שמנת וגרעינים מרק קרמי ועשיר",
+  "price": 18.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 83,
+  "name": "דג סלמון",
+  "categories": [
+   "דגים"
+  ],
+  "description": "פילה סלמון אפוי בתנור בתוספת שמן זית, עשבי תיבול וירק. מוגש חם. מתאים ל10-12 איש.",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "ל-10–12 איש",
+  "image": "d83.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 84,
+  "name": "פלטת דגים מעושנים",
+  "categories": [
+   "דגים"
+  ],
+  "description": "פלטת דגים מרעננת ומושקעת: הרינג, כדורי טונה מעושנת, מטיאס חתוך, סלמון מעושן, פלמידה מפולטת, מקרוסקה, הרינג כבוש, נסיכת הנילוס. מתאים ל20 איש.",
+  "price": 350.0,
+  "unit_kind": "serves",
+  "capacity": 20,
+  "unit_label": "ל-20 איש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 85,
+  "name": "פילה אמנון",
+  "categories": [
+   "דגים"
+  ],
+  "description": "פילה אמנון (מושט) אפוי בעשבי תיבול ותבלינים, פרוסות עגבניות ולימון - מנה חגיגית וטעימה במיוחד. מוגשת חם. כ-10 מנות מוגשות.",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "כ-10 מנות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 86,
+  "name": "דג בורי",
+  "categories": [
+   "דגים"
+  ],
+  "description": "פילה בורי ברוטב עגבניות ופלפלים - מצויינת ומוגשת חם. כ-10 מנות מוגשות.",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "כ-10 מנות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 87,
+  "name": "דג לברק",
+  "categories": [
+   "דגים"
+  ],
+  "description": "פילה לברק עסיסי ופיקנטי מלווה בירקות בתנור - מתאימה לכל אירוע. כ-10 מנות מוגשות.",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "כ-10 מנות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 88,
+  "name": "דג סול",
+  "categories": [
+   "דגים"
+  ],
+  "description": "פילה סול אפוי בציפוי פריך - מצויינת ומוגשת באסטתיות רבה. כ-10 מנות מוגשות.",
+  "price": 320.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "כ-10 מנות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 89,
+  "name": "קיגל ירושלמי",
+  "categories": [
+   "עולם"
+  ],
+  "description": "קיגל ירושלמי מתוק בניחוח קינמון. מגיע חם. 100 יחידות במגש.",
+  "price": 550.0,
+  "unit_kind": "units",
+  "capacity": 100,
+  "unit_label": "100 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 90,
+  "name": "קיגל תפוחי אדמה",
+  "categories": [
+   "עולם"
+  ],
+  "description": "קיגל תפוחי אדמה מלוח ופריך. מגיע חם. 80 יחידות במגש.",
+  "price": 465.0,
+  "unit_kind": "units",
+  "capacity": 80,
+  "unit_label": "80 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 93,
+  "name": "ג׳חנון",
+  "categories": [
+   "עולם"
+  ],
+  "description": "ג׳חנון חם וטרי בחיתוך סושי בתוספת רסק עגבניות וסחוג. כמות: 20 יחידות.",
+  "price": 140.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 94,
+  "name": "שוט מתוק",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "כוסות שוט במגוון טעמים: בסיס קרם שמנת בתוספת מוס פירות, מוס שוקולד, שוט טריקולד, שוט גבינה בתוספת פירורים וקדאיף, שוט שוקולד פריזר, שוט שוקולד בננה, שוט לימון פירות יער, שוט מנגו (בעונה) ושוט קפה מצופה. מחיר ליחידה",
+  "price": 7.5,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d94.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 95,
+  "name": "פטיפורים",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "ביס מתיקות חתוך ומוגש באסטיות רבה במגוון טעמים: גבינה פירורים, שוקולד, תפוחים מקורמלים, ריבועי בראוניז, סושי שוקולד, טראפלס, אגוזים, מרקיז חלוה וכדורי שוקולד. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d95.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 96,
+  "name": "מיני מאפינס",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "מיני מאפינס פריכים, ארומתיים ומתוקים במיוחד. בטעמים: שוקולד מושחת, וניל קוקוס ותפוז אגוזים. 20 יחידות במגש.",
+  "price": 150.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d96.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 97,
+  "name": "פחזניות ממולאות בקרם שמנת",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "פחזניות עסיסיות ממולאות בקרם שמנת וזיגוג שוקולד בלגי במעטפת קראנצ׳ית. 20 יחידות במגש.",
+  "price": 110.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d97.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 98,
+  "name": "מיני פאי מתוק",
+  "categories": [
+   "פינגר פוד מתוק",
+   "פינגר פוד מתוק פרווה"
+  ],
+  "description": "מיני פאי מבצק פריך במילויי: שוקולד בלגי, פיצוחים מקורמלים, מרנג לימון, קרמבל תפוחים, גנאש שוקולד ווניל איטלקי. מחיר ליחידה.",
+  "price": 6.5,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d98.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 99,
+  "name": "כדורי שוקולד",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "כדורי שוקולד נימוחים וטעימים מגולגלים בקוקוס / סוכריות צבעוניות לבחירה. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 100,
+  "name": "טראפלס שוקולד",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "שוקולד נטו איכותי טבול בקקאו משובח. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d100.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 101,
+  "name": "מיני בראוניז",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "בראוניז שוקולד בלגי איכותי בתוספת אגוזי מלך. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d101.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 102,
+  "name": "מיני מאפים",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "מאפי שמרים קראנצים מבחוץ ורכים מבפנים במילויי שוקולד, חמאה, גבינה, חלבה, תפוחים, קינמון, ואגוזים. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d102.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 103,
+  "name": "סושי אוראו",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "ביס מתיקות בעיצוב אסייתי חתוך ומוגש באסטיות רבה בטעם אוראו כ-20 יחידות במגש",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d103.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 104,
+  "name": "פחזניות בקרם פטיסייר",
+  "categories": [
+   "פינגר פוד מתוק"
+  ],
+  "description": "פחזניות עסיסיות ממולאות בקרם פסייר וזיגוג שוקולד בלגי במעטפת קראנצ׳ית. 20 יחידות במגש.",
+  "price": 110.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": false
+ },
+ {
+  "id": 105,
+  "name": "מגש פירות",
+  "categories": [
+   "פירות"
+  ],
+  "description": "מגש ססגוני ומפנק המכיל את שלל פירות העונה חתוכים כפינגר פוד מוגשים באסתטיות ומוכנים לאכילה. מתאים ל22-25 איש.",
+  "price": 300.0,
+  "unit_kind": "serves",
+  "capacity": 22,
+  "unit_label": "ל-22–25 איש",
+  "image": "d105.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 106,
+  "name": "שוט מוזלי",
+  "categories": [
+   "פירות"
+  ],
+  "description": "יוגורט צונן 4% שומן על מצע דבש / סילאן בשילוב פירות טריים וגרנולה. מחיר ליחידה.",
+  "price": 14.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d106.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 107,
+  "name": "שוט סלט פירות",
+  "categories": [
+   "פירות"
+  ],
+  "description": "פירות חתוכים באסתטיות רבה מוגשים בכוס אישית. מחיר ליחידה.",
+  "price": 14.0,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d107.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 108,
+  "name": "אבטיח ומלון",
+  "categories": [
+   "פירות"
+  ],
+  "description": "מגש קייצי ומרענן של אבטיח ומלון מוגש כסלייסים אסתטיים. מתאים ל15-20 איש.",
+  "price": 140.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–20 איש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 109,
+  "name": "אבטיח ובולגרית",
+  "categories": [
+   "פירות"
+  ],
+  "description": "מגש קייצי ומרענן של אבטיח ובולגרית. מתאים ל15-20 איש.",
+  "price": 180.0,
+  "unit_kind": "serves",
+  "capacity": 15,
+  "unit_label": "ל-15–20 איש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 110,
+  "name": "מוס קינדר",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קרם שוקולד ונוגט על בסיס אגוזי לוז, שוקולד ונוגט, בציפוי גנאש שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d110.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 111,
+  "name": "מוס שלושה שוקולדים",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "גבעות של קרם שוקולד לבן, קרם שוקולד מריר וקרם קפה מצופים פירורי עוגת שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d111.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 112,
+  "name": "מוס מוצארט",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קרם שוקולד לבן וקרם שוקולד נוגט בשילוב שכבות של מרנג שוקולד ואגוזים בציפוי גנאש שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d112.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 113,
+  "name": "לוטוס חלומי",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "מוס לוטוס וקרם וניל צרפתי בציפוי גנאש לוטוס ושברי אגוזים מסוכרים על מצע לוטוס קריספי וקרמבל. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d113.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 114,
+  "name": "מוס טרמיסו",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קרם גבינת מסקרפונה עם ליקר קפה על מצע בישקוטים באספרסו. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d114.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 115,
+  "name": "מוס רוזמרי",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קרם שוקולד בלגי ונוגט על בסיס קראנצ׳ אגוזים בציפוי גנאש שוקולד חלב. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d115.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 116,
+  "name": "מוס סניקרס",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "שכבות קרם חמאת בוטנים עם שבבי שוקולד ובוטנים קלויים בשילוב קרם שוקולד וקרמל בוטנים בציפוי גנאש שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d116.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 117,
+  "name": "מוס מרקיז שוקולד",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "מרקיז שוקולד בלגי מריר על שכבת נוגט קראנצ'ית ומרנג אגוזי לוז בציפוי גנאש שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d117.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 118,
+  "name": "מוס ולנטינו",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קטיפת שוקולד ופרורי קראמבל בשילוב שכבות של מוס שוקולד איטלקי ופנקוטת קפה על מצע קראמבל שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d118.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 119,
+  "name": "מוס פסיפלורה ושוקולד לבן",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קרם פסיפלורה על מרנג נוגט בציפוי גנאש שוקולד לבן ומחית פסיפלורה טרייה. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d119.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 120,
+  "name": "קרם שוקולד ופקאן",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "מוס שוקולד לבן עם שבבי פקאן סיני עטוף בגנאש שוקולד מריר קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d120.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 121,
+  "name": "קרם באונטי",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "ריבת חלב וקרם שוקולד בלגי על מצע גנאש שוקולד מריר וקוקוס. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d121.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 122,
+  "name": "קרם חלבה",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "קרם חלבה ושוקולד בלגי על מרנג שוקולד ואגוזים בציפוי שבבי פיסטוק וגנאש שוקולד לבן. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d122.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 123,
+  "name": "מוס פניני שוקולד",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "גנאש שוקולד מריר ופניני שוקולד מצפים את שכבות קרם שוקולד בלגי, לבן וברוניז על מצע של מרנג שוקולד ואגוזים. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 124,
+  "name": "מוס מסקרפונה",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "שוקולד מריר וקרם מסקרפונה בצופים בנטיפי שוקולד לבן ואגוזים מקורמלים, על מרנג שוקולד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 125,
+  "name": "קרם ריבת חלב ואספרסו",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "בראוניס עשיר על קרם ריבת חלב, קרם קפה ומייפל בציפוי גנאש אספרסו. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 126,
+  "name": "מוס נוטלה ושוקולד לבן",
+  "categories": [
+   "עוגות מוס וקרם"
+  ],
+  "description": "מצע בצק פריך בקרם נוטלה ומוס שוקולד לבן בציפוי גנאש שוקולד לבן. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 127,
+  "name": "גבינה אפויה וקפוצ׳ינו",
+  "categories": [
+   "עוגות גבינה"
+  ],
+  "description": "עוגת גבינה עשירה בטעמים, גבוהה ומרשימה בשילוב גנאש קפוצ'ינו ומעוטר בשבבי פקאן סיני קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d127.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 128,
+  "name": "גבינה אפויה ותותים",
+  "categories": [
+   "עוגות גבינה"
+  ],
+  "description": "עוגת גבינה עשירה בטעמים, גבוהה ומרשימה בשילוב קונפיטורת תותים ביתית. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d128.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 129,
+  "name": "גבינה אפויה ומנגו",
+  "categories": [
+   "עוגות גבינה"
+  ],
+  "description": "עוגת גבינה עשירה בטעמים, גבוהה ומרשימה בציפוי קרם מנגו מרענן. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d129.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 130,
+  "name": "גבינה אפויה ושוקולד",
+  "categories": [
+   "עוגות גבינה"
+  ],
+  "description": "עוגת גבינה אפויה ביתית על מצע עוגיות חמאה בציפוי שוקולד מריר. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d130.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 131,
+  "name": "מוס גבינה ופירורים",
+  "categories": [
+   "עוגות גבינה"
+  ],
+  "description": "בסיס בצק חמאה פריך ומעליו מוס גבינה עם גרגירי וניל ופרורים זהובים. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d131.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 132,
+  "name": "פאי שוקולד נוטלה",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי שוקולד בשילוב קרם אגוזים ונוגט בציפוי גנאש שוקולד חלב קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d132.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 133,
+  "name": "אמריקן פאי",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי תפוחים בשילוב קינמון וצימוקים במעטפת בצק פריך. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d133.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 134,
+  "name": "פאי אגוזים",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי מגוון אגוזים: אגוזי מלך, אגוזי לוז ואגוזי פקאן עטופים בקרמל טופי קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d134.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 135,
+  "name": "פאי שזיפים ופירות",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי במילוי קרם שקדים איכותי בשילוב שזיפים טריים ומגוון פירות. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d135.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 136,
+  "name": "פאי אגסים",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי במילוי קרם שקדים איכותי בשילוב אגסים טריים אפויים קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d136.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 137,
+  "name": "פאי קרם שקדים ותותים",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי בצק פריך עם קרם שקדים וקונפיטורה תות. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d137.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 138,
+  "name": "שטרוייזל תפוחים",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי תפוחים, צימוקים וקינמון במעטפת פירורי שטרוייזל. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d138.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 139,
+  "name": "פאי פחזניות ממולאות",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "פאי במילוי קרם וניל ופחזניות בציפוי גנאש שוקולד ושברי שוקלד. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 140,
+  "name": "פאי קרם טופי",
+  "categories": [
+   "עוגות פאי"
+  ],
+  "description": "בצק פריך במילוי בננות מקורמלות וקרם טופי מצופה קוקוס. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 141,
+  "name": "קראנצ׳ שוקולד",
+  "categories": [
+   "עוגות קראנצ׳"
+  ],
+  "description": "רולדת שמרים עם דפי בצק דקיקים במיוחד ועם מלית שוקולד עשירה, לחה ועסיסית. תבנית אינגליש פרוסה ל12 יחידות.",
+  "price": 50.0,
+  "unit_kind": "serves",
+  "capacity": 12,
+  "unit_label": "12 פרוסות",
+  "image": "d141.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 142,
+  "name": "קראנצ׳ חלבה",
+  "categories": [
+   "עוגות קראנצ׳"
+  ],
+  "description": "רולדת שמרים עם דפי בצק דקיקים במיוחד ועם מלית חלבה עשירה, לחה ועסיסית. תבנית אינגלית פרוסה ל12 יחידות",
+  "price": 50.0,
+  "unit_kind": "serves",
+  "capacity": 12,
+  "unit_label": "12 פרוסות",
+  "image": "d142.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 143,
+  "name": "קראנצ׳ קינמון",
+  "categories": [
+   "עוגות קראנצ׳"
+  ],
+  "description": "רולדת שמרים עם דפי בצק דקיקים במיוחד ועם מלית קינמון עשירה, לחה ועסיסית. תבנית אינגליש פרוסה ל12 יחידות.",
+  "price": 50.0,
+  "unit_kind": "serves",
+  "capacity": 12,
+  "unit_label": "12 פרוסות",
+  "image": "d143.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 144,
+  "name": "שוט מתוק פרווה",
+  "categories": [
+   "פינגר פוד מתוק פרווה"
+  ],
+  "description": "כוסות שוט במגוון טעמים: בסיס קרם שמנת צמחית בתוספת מוס פירות, מוס שוקולד, שוט טריקולד, שוט גבינה צמחית בתוספת פירורים וקדאיף, שוט שוקולד פריזר, שוט שוקולד בננה, שוט לימון פירות יער, שוט מנגו (בעונה) ושוט קפה מצופה. מחיר ליחידה",
+  "price": 7.5,
+  "unit_kind": "single",
+  "capacity": 1,
+  "unit_label": "מחיר ליחידה",
+  "image": "d144.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 145,
+  "name": "פטיפורים פרווה",
+  "categories": [
+   "פינגר פוד מתוק פרווה"
+  ],
+  "description": "ביס מתיקות חתוך ומוגש באסטיות רבה במגוון טעמים: שוקולד, סושי שוקולד, ריבועי בראוניז, טראפלס, אגוזים, מרקיז חלבה וכדורי שוקולד. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d145.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 146,
+  "name": "כדורי שוקולד פרווה",
+  "categories": [
+   "פינגר פוד מתוק פרווה"
+  ],
+  "description": "כדורי שוקולד נימוחים וטעימים מגולגלים בקוקוס / סוכריות צבעוניות לבחירה. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 147,
+  "name": "מיני בראוניז פרווה",
+  "categories": [
+   "פינגר פוד מתוק פרווה"
+  ],
+  "description": "בראוניז שוקולד בלגי איכותי בתוספת אגוזי מלך. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "d147.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 149,
+  "name": "עוגת מוס אוראו",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "בראוניז קרם אוראו בציפוי שוקולד מריר, קליק ועוגיות. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d149.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 150,
+  "name": "עוגת מוס שוקולד",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "מוס שוקולד על בסיס מרנג אגוזים בציפוי גנאש שוקולד מריר קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d150.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 151,
+  "name": "עוגת מוס לוטוס",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "קראנצ' לוטוס על בסיס קראמבל, קרם לוטוס וקרם וניל בשילוב שוקולד קריספי בציפוי לוטוס ובוטנים מסוכרים. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d151.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 152,
+  "name": "עוגת מוס דואט שוקולד",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "קרם שוקולד בלגי, קרם קפה בשילוב פקאנים מסוכרים על מצע של בראוניס ובציפוי של גנאש שוקולד מריר קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d152.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 153,
+  "name": "עוגת מוס סניקרס",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "קרם שוקולד בלגי בשילוב קרמל חמאת בוטנים על עוגת שוקולד פאדג' ומרנג אגוזים בציפוי גנאש שוקולד מריר. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d153.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 154,
+  "name": "גבינה ותות טבעונית",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "קרם גבינה צמחי עם תותים טריים מצופה שברי בישקוטים קרנצי׳ם. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d154.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 155,
+  "name": "עוגת פאי אגסים",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "פאי במילוי קרם שקדים איכותי בשילוב אגסים טריים אפויים. קוטר 26 פרוס ל16.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d155.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 156,
+  "name": "עוגת פאי מרנג לימון",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "בצק פריך במילוי קרם מרנג לימון. קוטר 24 פרוס ל16.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d156.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 157,
+  "name": "עוגת פאי שוקולד",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "בצק פריך במילוי קרם שוקולד. קוטר 24 פרוס ל16. שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d157.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 158,
+  "name": "עוגת פאי תפוחים בקרמל",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "בצק פריך במילוי קרם תפוחים בקרמל וקינמון. קוטר 24 פרוס ל16.",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d158.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 159,
+  "name": "עוגת פס",
+  "categories": [
+   "עוגות פרווה"
+  ],
+  "description": "עוגה בחושה וקלילה, מגיעה במגוון טעמים",
+  "price": 45.0,
+  "unit_kind": "serves",
+  "capacity": 10,
+  "unit_label": "",
+  "image": "d159.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 160,
+  "name": "עוגת קרם גבינה ללא סוכר",
+  "categories": [
+   "עוגות ועוגיות ללא סוכר"
+  ],
+  "description": "עוגת קרם גבינה עשירה בטעמים, גבוהה ומרשימה ללא סוכר על בצק פריך מצופה קקאו. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d160.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 161,
+  "name": "עוגת קרם שוקולד ללא סוכר",
+  "categories": [
+   "עוגות ועוגיות ללא סוכר"
+  ],
+  "description": "שכבות קרם שוקולד עשירה בטעמים, גבוהה ומרשימה ללא סוכר וגנאש שוקולד בלגי. קוטר 26 פרוס 16 שלט עשוי שוקולד עם כיתוב ללא עלות נוספת",
+  "price": 220.0,
+  "unit_kind": "serves",
+  "capacity": 16,
+  "unit_label": "16 פרוסות",
+  "image": "d161.jpg",
+  "image_source": "studio",
+  "available": true
+ },
+ {
+  "id": 162,
+  "name": "שטרודל תפוח עץ ללא סוכר",
+  "categories": [
+   "עוגות ועוגיות ללא סוכר"
+  ],
+  "description": "מעטה שביר וקראנצ׳י במילוי מחית תפוח עץ. רכה, עשירה ונמסה בפה. תבנית אינגליש פרוסה ל18 יחידות.",
+  "price": 90.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "18 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 163,
+  "name": "שטרויידל פרג ללא סוכר",
+  "categories": [
+   "עוגות ועוגיות ללא סוכר"
+  ],
+  "description": "מעטה שביר וקראנצ׳י במילוי קרם פרג. רכה, עשירה ונמסה בפה. תבנית אינגליש פרוסה ל18 יחידות.",
+  "price": 90.0,
+  "unit_kind": "serves",
+  "capacity": 18,
+  "unit_label": "18 פרוסות",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 164,
+  "name": "פטיפור פאי תפוחים ללא סוכר",
+  "categories": [
+   "עוגות ועוגיות ללא סוכר"
+  ],
+  "description": "ביס מתיקות של שכבות של בצק פריך ומתוק, עם מילוי של תפוחים חמצמצים מחוזקים בסוכר וקינמון. חתוך ומוגש באסטיות רבה. 20 יחידות במגש.",
+  "price": 100.0,
+  "unit_kind": "units",
+  "capacity": 20,
+  "unit_label": "20 יח׳ במגש",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ },
+ {
+  "id": 900,
+  "name": "צ׳יפס אפוי בתנור",
+  "categories": [
+   "פסטות, מוקפצים ותפוחי אדמה"
+  ],
+  "description": "צ׳יפס אפוי בתנור, הטעים והמוכר. חביב על ילדים ואהוב גם על המבוגרים. בתוספת קטשופ. גסטרונום גדול.",
+  "price": 250.0,
+  "unit_kind": "serves",
+  "capacity": 40,
+  "unit_label": "גסטרונום גדול",
+  "image": "placeholder.jpg",
+  "image_source": "missing",
+  "available": true
+ }
+]
