@@ -13,7 +13,7 @@ define( 'CB_VERSION', '0.1.0' );
 define( 'CB_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CB_URL', plugin_dir_url( __FILE__ ) );
 
-foreach ( array( 'settings', 'products', 'menus', 'cart', 'quote', 'checkout', 'orders', 'admin-pages', 'contact', 'recipes' ) as $cb_file ) {
+foreach ( array( 'settings', 'products', 'menus', 'cart', 'quote', 'checkout', 'orders', 'admin-pages', 'contact', 'recipes', 'importer', 'import-page' ) as $cb_file ) {
 	require_once CB_DIR . "includes/{$cb_file}.php";
 }
 if ( defined( 'WP_CLI' ) && WP_CLI ) {

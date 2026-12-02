@@ -1,0 +1,16 @@
+name: קבצי התקנה
+# Builds the plugin and theme zips on every push; download them from the run's Artifacts.
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  zips:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/build-zips.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cafe-baagala-zips
+          path: dist/*.zip
+          retention-days: 30

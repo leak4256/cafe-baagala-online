@@ -5,6 +5,17 @@
 
 defined( 'ABSPATH' ) || exit;
 
+/* The site is Hebrew even when WordPress itself was installed in another language. */
+add_action( 'after_setup_theme', function () {
+	global $wp_locale;
+	if ( ! is_admin() && $wp_locale ) {
+		$wp_locale->text_direction = 'rtl';
+	}
+}, 1 );
+add_filter( 'language_attributes', function ( $out ) {
+	return is_admin() ? $out : 'dir="rtl" lang="he-IL"';
+} );
+
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'post-thumbnails' );
