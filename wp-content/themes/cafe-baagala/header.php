@@ -9,7 +9,7 @@
 <?php wp_body_open(); ?>
 <a class="skip" href="#main">דילוג לתוכן</a>
 <header class="top"><div class="top-in">
-	<a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="קפה בעגלא, קייטרינג ומגשי אירוח, לדף הבית"><img src="<?php echo esc_url( cb_t_img( 'logo.png' ) ); ?>" alt="קפה בעגלא, קייטרינג ומגשי אירוח" width="160" height="40"></a>
+	<a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="קפה בעגלא, קייטרינג ומגשי אירוח, לדף הבית"><img class="lg-full" src="<?php echo esc_url( cb_t_img( 'logo-full.png' ) ); ?>" alt="קפה בעגלא, קייטרינג ומגשי אירוח" width="138" height="60"><img class="lg-text" src="<?php echo esc_url( cb_t_img( 'logo.png' ) ); ?>" alt="קפה בעגלא, קייטרינג ומגשי אירוח" width="160" height="40"></a>
 	<nav class="nav" id="nav" aria-label="ניווט ראשי">
 		<?php foreach ( cb_t_nav() as $label => $item ) : ?>
 			<a href="<?php echo esc_url( $item[0] ); ?>" class="<?php echo $item[1] ? 'on' : ''; ?>"<?php echo $item[1] ? ' aria-current="page"' : ''; ?>><?php echo esc_html( $label ); ?></a>

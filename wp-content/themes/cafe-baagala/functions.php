@@ -31,6 +31,13 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_script( 'cb-site', get_theme_file_uri( 'assets/js/site.js' ), array(), $v, true );
 } );
 
+/* Browser tab icon: the man with the coffee cart from the logo (unless one is set under Appearance → Customize). */
+add_action( 'wp_head', function () {
+	if ( ! has_site_icon() ) {
+		printf( '<link rel="icon" type="image/png" href="%s">' . "\n", esc_url( cb_t_img( 'icon.png' ) ) );
+	}
+} );
+
 /* WooCommerce: no breadcrumbs or sidebar; our own wrappers. */
 remove_action( 'woocommerce_before_main_content', 'woocommerce_breadcrumb', 20 );
 remove_action( 'woocommerce_sidebar', 'woocommerce_get_sidebar', 10 );

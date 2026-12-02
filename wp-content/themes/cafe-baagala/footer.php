@@ -1,7 +1,7 @@
 </main>
 <footer class="band site" id="contact"><div class="foot">
 	<div>
-		<img class="flogo" src="<?php echo esc_url( cb_t_img( 'logo.png' ) ); ?>" alt="קפה בעגלא">
+		<img class="flogo" src="<?php echo esc_url( cb_t_img( 'logo-full-light.png' ) ); ?>" alt="קפה בעגלא, קייטרינג ומגשי אירוח" width="212" height="92" loading="lazy">
 		<p class="mut">מגשי אירוח וקייטרינג לאירועים, כנסים ושמחות משפחתיות. חוויה, טעם, שירות.</p>
 		<p class="mut" style="margin-top:12px">כשרות בד״ץ בית יוסף</p>
 	</div>

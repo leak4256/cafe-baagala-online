@@ -34,27 +34,68 @@
 		inp.dispatchEvent(new Event('input', { bubbles: true }));
 	});
 
-	/* shop: category chips + search */
+	/* header height, for everything that sticks under it */
+	var top = $('.top');
+	var setTop = function () { if (top) document.documentElement.style.setProperty('--top-h', top.offsetHeight + 'px'); };
+	setTop(); window.addEventListener('resize', setTop);
+
+	/* shop: one section per category; the category list follows the scroll */
 	var shop = $('#shop');
 	if (shop) {
-		var cat = shop.getAttribute('data-start') || 'הכל', q = '', cards = $$('.prod', shop);
+		var cnav = $('#cnav'), links = $$('a[data-sec]', cnav), secs = $$('.csec', shop), cards = $$('.prod', shop), q = '', vegan = false, current = null;
+		// the category bar sticks under the header only on narrow screens (it is a side column on wide ones)
+		var barH = function () { return cnav.offsetHeight < 100 ? cnav.offsetHeight : 0; };
+		var offset = function () { return (top ? top.offsetHeight : 0) + barH() + 16; };
+		var mark = function (id) {
+			if (id === current) return; current = id;
+			links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-sec') === id); });
+			var a = cnav.querySelector('a[data-sec="' + id + '"]'); if (!a) return;
+			var n = cnav.getBoundingClientRect(), r = a.getBoundingClientRect();
+			if (cnav.scrollWidth > cnav.clientWidth + 2) cnav.scrollBy({ left: (r.left + r.width / 2) - (n.left + n.width / 2), behavior: still ? 'auto' : 'smooth' });
+			else if (cnav.scrollHeight > cnav.clientHeight + 2) cnav.scrollBy({ top: (r.top + r.height / 2) - (n.top + n.height / 2), behavior: still ? 'auto' : 'smooth' });
+		};
+		var spy = function () {
+			var y = offset() + 40, id = null;
+			secs.forEach(function (s) { if (!s.hidden && s.getBoundingClientRect().top <= y) id = s.id; });
+			if (!id) { var first = secs.filter(function (s) { return !s.hidden; })[0]; id = first && first.id; }
+			if (id) mark(id);
+		};
+		var ticking = false;
+		window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; spy(); }); } }, { passive: true });
+		var go = function (id, smooth) {
+			var s = document.getElementById(id); if (!s) return;
+			var dy = s.getBoundingClientRect().top - offset();
+			// smooth only for short trips; a long one would take seconds on a phone ('instant' also overrides CSS scroll-behavior)
+			window.scrollTo({ top: dy + window.pageYOffset, behavior: smooth && Math.abs(dy) < 2500 ? 'smooth' : 'instant' });
+			mark(id);
+		};
+		cnav.addEventListener('click', function (e) {
+			var a = e.target.closest('a[data-sec]'); if (!a) return;
+			e.preventDefault(); go(a.getAttribute('data-sec'), !still);
+		});
 		var apply = function () {
 			var shown = 0;
 			cards.forEach(function (c) {
-				var ok = (cat === 'הכל' || c.getAttribute('data-cats').split('|').indexOf(cat) > -1) && (!q || c.getAttribute('data-text').indexOf(q) > -1);
+				var ok = (!q || c.getAttribute('data-text').indexOf(q) > -1) && (!vegan || c.getAttribute('data-cats').split('|').indexOf('טבעוני') > -1);
 				c.hidden = !ok; if (ok) shown++;
 			});
-			$$('[data-cat]', shop).forEach(function (b) { if (b.classList.contains('chip')) b.classList.toggle('on', b.getAttribute('data-cat') === cat); });
+			secs.forEach(function (s) {
+				var n = $$('.prod:not([hidden])', s).length, a = cnav.querySelector('a[data-sec="' + s.id + '"]');
+				s.hidden = !n;
+				if (a) { a.hidden = !n; a.querySelector('small').textContent = n; }
+			});
 			$('#cnt2').textContent = shown;
 			$('#none').hidden = shown > 0;
+			current = null; spy();
 		};
-		shop.addEventListener('click', function (e) {
-			var b = e.target.closest('.chip[data-cat]');
-			if (b) { cat = b.getAttribute('data-cat'); apply(); }
-		});
 		$('#sq').addEventListener('input', function () { q = this.value.trim(); apply(); });
-		if (!$$('.chip[data-cat]', shop).some(function (b) { return b.getAttribute('data-cat') === cat; })) cat = 'הכל';
-		apply();
+		$('#vg').addEventListener('change', function () { vegan = this.checked; apply(); });
+		// ?cat=… (links from the trays page) opens at that section
+		var start = shop.getAttribute('data-start') || (location.search.match(/[?&]cat=([^&]+)/) || [])[1];
+		if (start) { try { start = decodeURIComponent(start.replace(/\+/g, ' ')); } catch (err) { start = ''; } }
+		var target = start && links.filter(function (a) { return a.getAttribute('data-name') === start; })[0];
+		if (target) window.addEventListener('load', function () { go(target.getAttribute('data-sec'), false); });
+		spy();
 
 		/* quick view */
 		var qv = $('#qv');

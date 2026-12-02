@@ -15,9 +15,10 @@ $sections = array(
 	<div class="hero-in">
 		<img class="hero-img" src="<?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?>" srcset="<?php echo esc_url( cb_t_img( 'hero-1000.jpg' ) ); ?> 1000w, <?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?> 2001w" sizes="100vw" alt="כריכי קרואסון, פירות יער וקפה על שולחן אירוח" fetchpriority="high">
 		<div class="hero-t">
-			<span class="kick glass">קייטרינג ומגשי אירוח · כשרות בד״ץ בית יוסף</span>
-			<h1>האוכל מספר את הסיפור של האירוע</h1>
-			<p>מגשי אירוח וקייטרינג מוקפדים לכנסים, ישיבות ושמחות משפחתיות. מוכנים להגשה, מגיעים בזמן, ונראים בדיוק כמו שדמיינתם.</p>
+			<span class="kick glass">כשרות מהודרת · בד״ץ בית יוסף</span>
+			<h1>קפה בעגלא</h1>
+			<p class="hero-sub">קייטרינג ומגשי אירוח</p>
+			<p>האוכל מספר את הסיפור של האירוע</p>
 			<div class="hero-b">
 				<a class="btn" href="<?php echo esc_url( $menus ); ?>">לתפריטים לאירוע</a>
 				<a class="btn glass" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">הזמנה אונליין</a>

@@ -140,6 +140,18 @@ class CB_Importer {
 	private function dishes( $offset = 0, $limit = 0 ) {
 		$dishes = $this->json( 'dishes.json' );
 		$batch  = $limit ? array_slice( $dishes, $offset, $limit ) : $dishes;
+		if ( ! $offset ) {
+			// Category order on the shop page = order of first appearance in dishes.json (as on the old site).
+			$order = array();
+			foreach ( $dishes as $d ) {
+				foreach ( $d['categories'] as $c ) {
+					$order[ $c ] = $order[ $c ] ?? count( $order );
+				}
+			}
+			foreach ( $order as $name => $i ) {
+				update_term_meta( $this->term( $name ), 'order', $i );
+			}
+		}
 		foreach ( $batch as $d ) {
 			$existing = wc_get_products( array( 'limit' => 1, 'return' => 'ids', 'status' => 'any', 'meta_key' => '_cb_legacy_id', 'meta_value' => $d['id'] ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
 			$p        = $existing ? wc_get_product( $existing[0] ) : new WC_Product_Simple();
@@ -149,7 +161,9 @@ class CB_Importer {
 			$p->set_regular_price( (string) $d['price'] );
 			$p->set_status( 'publish' );
 			$p->set_stock_status( $d['available'] ? 'instock' : 'outofstock' );
-			$p->set_category_ids( array_map( array( $this, 'term' ), $d['categories'] ) );
+			$cats = array_map( array( $this, 'term' ), $d['categories'] );
+			$p->set_category_ids( $cats );
+			$p->update_meta_data( '_cb_primary_cat', $cats[0] ); // the shop shows each dish once, in this section
 			$p->set_image_id( $this->image( $d['image'] ) );
 			$p->update_meta_data( '_cb_legacy_id', $d['id'] );
 			$p->update_meta_data( '_cb_unit_kind', $d['unit_kind'] );
