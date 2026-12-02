@@ -1,0 +1,72 @@
+name: עדכון האתר ב-AWS
+# On every push to main: copies the theme and the plugin to the Lightsail server and,
+# when data/ or the importer changed, runs the import. Needs two repository secrets:
+#   LIGHTSAIL_HOST     the server's static IP
+#   LIGHTSAIL_SSH_KEY  the server's private SSH key (Lightsail → Account → SSH keys → download)
+# Without them the run ends with a notice and changes nothing.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      import:
+        description: "להריץ גם ייבוא נתונים (מנות ותפריטים)?"
+        type: boolean
+        default: false
+concurrency:
+  group: deploy-lightsail
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HOST: ${{ secrets.LIGHTSAIL_HOST }}
+      SSH_KEY: ${{ secrets.LIGHTSAIL_SSH_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check settings
+        id: cfg
+        run: |
+          if [ -z "$HOST" ] || [ -z "$SSH_KEY" ]; then
+            echo "::notice::LIGHTSAIL_HOST / LIGHTSAIL_SSH_KEY are not set yet, nothing was deployed."
+            echo "ready=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Decide whether to import
+        id: imp
+        if: steps.cfg.outputs.ready == 'yes'
+        env:
+          BEFORE: ${{ github.event.before }}
+          FORCE: ${{ github.event.inputs.import }}
+        run: |
+          run=no
+          if [ "$FORCE" = "true" ]; then run=yes
+          elif [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then run=yes
+          elif git diff --name-only "$BEFORE" HEAD | grep -qE '^(data/|wp-content/plugins/cafe-baagala-core/includes/importer\.php)'; then run=yes
+          fi
+          echo "Import: $run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy
+        if: steps.cfg.outputs.ready == 'yes'
+        env:
+          RUN_IMPORT: ${{ steps.imp.outputs.run }}
+        run: |
+          set -euo pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/lightsail
+          chmod 600 ~/.ssh/lightsail
+          SSH="ssh -i $HOME/.ssh/lightsail -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=20 bitnami@$HOST"
+          rel="$(mktemp -d)"
+          cp -r wp-content/themes/cafe-baagala "$rel/"
+          cp -r wp-content/plugins/cafe-baagala-core "$rel/"
+          cp -r data "$rel/cafe-baagala-core/data"
+          cp scripts/deploy/remote.sh "$rel/"
+          tar czf - -C "$rel" . | $SSH 'rm -rf ~/cb-release && mkdir -p ~/cb-release && tar xzf - -C ~/cb-release'
+          $SSH "bash ~/cb-release/remote.sh $RUN_IMPORT && rm -rf ~/cb-release"
+          echo "::notice::האתר עודכן (ייבוא: $RUN_IMPORT) — http://$HOST"
