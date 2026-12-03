@@ -90,7 +90,6 @@ if ( 'calc' === $menu['type'] ) :
 				<dt style="color:var(--ink);font-weight:600">סה״כ</dt><dd class="tot" data-cb="total"><?php echo esc_html( cb_money( $calc['total'] ) ); ?></dd>
 			</dl>
 			<p class="note" style="margin:-6px 0 16px"><span data-cb="pp"><?php echo esc_html( cb_money( ( $a + $k ) ? $calc['total'] / ( $a + $k ) : 0 ) ); ?></span> לאורח</p>
-			<div class="cb-reset in-sum" data-cb="reset" hidden><span>כמויות שונו ב-<b data-cb="changed">0</b> מנות</span><button type="button" class="btn ghost wide">↺ חזרה לכמויות המומלצות</button></div>
 			<button class="btn wide" type="submit" name="cb_add_menu" value="1"><?php echo $data ? 'עדכון ההזמנה' : 'הוספה להזמנה'; ?></button>
 			<p class="note">שינויים בכמות אפשריים עד 7 ימי עבודה לפני האירוע.</p>
 		</div></aside>

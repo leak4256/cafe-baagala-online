@@ -76,13 +76,13 @@
 		var apply = function () {
 			var shown = 0;
 			cards.forEach(function (c) {
-				var ok = (!q || c.getAttribute('data-text').indexOf(q) > -1) && (!vegan || c.getAttribute('data-cats').split('|').indexOf('טבעוני') > -1);
+				var ok = (!q || c.getAttribute('data-text').indexOf(q) > -1) && (!vegan || c.hasAttribute('data-vegan'));
 				c.hidden = !ok; if (ok) shown++;
 			});
 			secs.forEach(function (s) {
 				var n = $$('.prod:not([hidden])', s).length, a = cnav.querySelector('a[data-sec="' + s.id + '"]');
 				s.hidden = !n;
-				if (a) { a.hidden = !n; a.querySelector('small').textContent = n; }
+				if (a) a.hidden = !n;
 			});
 			$('#cnt2').textContent = shown;
 			$('#none').hidden = shown > 0;

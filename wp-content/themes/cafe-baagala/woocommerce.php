@@ -25,7 +25,7 @@ if ( is_shop() || is_product_taxonomy() ) :
 		<?php woocommerce_output_all_notices(); ?>
 		<nav class="cnav" id="cnav" aria-label="קטגוריות">
 			<?php foreach ( $cats as $c ) : ?>
-				<a href="#c-<?php echo esc_attr( $c->term_id ); ?>" data-sec="c-<?php echo esc_attr( $c->term_id ); ?>" data-name="<?php echo esc_attr( $c->name ); ?>"><?php echo esc_html( $c->name ); ?> <small><?php echo count( $by[ $c->term_id ] ); ?></small></a>
+				<a href="#c-<?php echo esc_attr( $c->term_id ); ?>" data-sec="c-<?php echo esc_attr( $c->term_id ); ?>" data-name="<?php echo esc_attr( $c->name ); ?>"><?php echo esc_html( $c->name ); ?></a>
 			<?php endforeach; ?>
 		</nav>
 		<div class="shop-main">
@@ -41,10 +41,9 @@ if ( is_shop() || is_product_taxonomy() ) :
 						<?php
 						foreach ( $by[ $c->term_id ] as $p ) :
 							$info  = cb_dish_info( $p );
-							$names = wp_list_pluck( get_the_terms( $p->get_id(), 'product_cat' ) ?: array(), 'name' );
 							$qty   = 'single' === $info['kind'] ? 10 : 1;
 							?>
-							<div class="pk prod" data-cats="<?php echo esc_attr( implode( '|', $names ) ); ?>" data-text="<?php echo esc_attr( $p->get_name() . ' ' . wp_strip_all_tags( $p->get_short_description() ) ); ?>">
+							<div class="pk prod"<?php echo $p->get_meta( '_cb_vegan' ) ? ' data-vegan="1"' : ''; ?> data-text="<?php echo esc_attr( $p->get_name() . ' ' . wp_strip_all_tags( $p->get_short_description() ) ); ?>">
 								<button type="button" class="qv-open" style="all:unset;cursor:pointer;display:block" aria-label="פרטים על <?php echo esc_attr( $p->get_name() ); ?>"
 									data-name="<?php echo esc_attr( $p->get_name() ); ?>" data-desc="<?php echo esc_attr( wp_strip_all_tags( $p->get_short_description() ) ); ?>"
 									data-label="<?php echo esc_attr( $info['label'] ); ?>" data-price="<?php echo esc_attr( cb_money( $info['price'] ) ); ?>"

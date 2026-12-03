@@ -170,6 +170,7 @@ class CB_Importer {
 			$p->update_meta_data( '_cb_capacity', $d['capacity'] );
 			$p->update_meta_data( '_cb_unit_label', $d['unit_label'] );
 			$p->update_meta_data( '_cb_image_source', $d['image_source'] );
+			$p->update_meta_data( '_cb_vegan', empty( $d['vegan'] ) ? 0 : 1 );
 			$p->update_meta_data( '_cb_legacy_aliases', implode( ',', $d['aliases'] ?? array() ) );
 			$this->products[ $d['id'] ] = $p->save();
 			foreach ( $d['aliases'] ?? array() as $alias ) {
@@ -178,7 +179,37 @@ class CB_Importer {
 		}
 		$next = $offset + count( $batch );
 		$this->log( sprintf( 'Dishes: %d of %d', $next, count( $dishes ) ) );
-		return $limit && $next < count( $dishes ) ? $next : 0;
+		if ( $limit && $next < count( $dishes ) ) {
+			return $next;
+		}
+		$this->drop_old_categories( $dishes );
+		return 0;
+	}
+
+	/**
+	 * Deletes categories an earlier import created that the data no longer has (e.g. "טבעוני", now a per-dish flag),
+	 * once no dish is left in them. Categories added by hand in the admin are not touched.
+	 */
+	private function drop_old_categories( $dishes ) {
+		$keep = array();
+		foreach ( $dishes as $d ) {
+			foreach ( $d['categories'] as $c ) {
+				$keep[ $this->term( $c ) ] = true;
+			}
+		}
+		$prev = get_option( 'cb_imported_cats' );
+		if ( ! is_array( $prev ) ) { // imports before this list was kept: categories with the import's order meta
+			$prev = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => false, 'meta_key' => 'order', 'fields' => 'ids' ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
+			$prev = is_array( $prev ) ? $prev : array();
+		}
+		foreach ( $prev as $id ) {
+			$t = get_term( (int) $id, 'product_cat' );
+			if ( $t instanceof WP_Term && ! isset( $keep[ $t->term_id ] ) && ! $t->count && (int) get_option( 'default_product_cat' ) !== $t->term_id ) {
+				wp_delete_term( $t->term_id, 'product_cat' );
+				$this->log( 'Category removed: ' . $t->name );
+			}
+		}
+		update_option( 'cb_imported_cats', array_keys( $keep ), false );
 	}
 
 	/** Old-site dish id => product id, from the database (when dishes ran in an earlier request). */
