@@ -47,7 +47,7 @@ for i, it in enumerate(items):
              available='לא זמין' not in it['p'], aliases=[])
     seen[key] = o; out.append(o)
 # Extra item that appears in a quote but not on the old site (price from quote PQ26CB000564)
-out.append(dict(id=900, name='צ׳יפס אפוי בתנור', categories=['פסטות, מוקפצים ותפוחי אדמה'],
+out.append(dict(id=900, name='צ׳יפס אפוי בתנור', categories=['פסטות ותוספות'],
                 description='צ׳יפס אפוי בתנור, הטעים והמוכר. חביב על ילדים ואהוב גם על המבוגרים. בתוספת קטשופ. גסטרונום גדול.',
                 price=250.0, unit_kind='serves', capacity=40, unit_label='גסטרונום גדול', image='placeholder.jpg',
                 image_source='missing', available=True))
