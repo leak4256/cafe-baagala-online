@@ -3,6 +3,7 @@ name: עדכון האתר ב-AWS
 # when data/ or the importer changed, runs the import. Needs two repository secrets:
 #   LIGHTSAIL_HOST     the server's static IP
 #   LIGHTSAIL_SSH_KEY  the server's private SSH key (Lightsail → Account → SSH keys → download)
+# The SSH user is admin (Lightsail WordPress blueprint); a repository variable LIGHTSAIL_USER overrides it.
 # Without them the run ends with a notice and changes nothing.
 on:
   push:
@@ -22,6 +23,7 @@ jobs:
     env:
       HOST: ${{ secrets.LIGHTSAIL_HOST }}
       SSH_KEY: ${{ secrets.LIGHTSAIL_SSH_KEY }}
+      SSH_USER: ${{ vars.LIGHTSAIL_USER || 'admin' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,7 +63,7 @@ jobs:
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/lightsail
           chmod 600 ~/.ssh/lightsail
-          SSH="ssh -i $HOME/.ssh/lightsail -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=20 bitnami@$HOST"
+          SSH="ssh -i $HOME/.ssh/lightsail -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=20 $SSH_USER@$HOST"
           rel="$(mktemp -d)"
           cp -r wp-content/themes/cafe-baagala "$rel/"
           cp -r wp-content/plugins/cafe-baagala-core "$rel/"
