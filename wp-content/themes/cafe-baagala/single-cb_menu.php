@@ -6,7 +6,6 @@ get_header();
 $menu   = cb_menu( get_queried_object() );
 $guests = isset( $_GET['guests'] ) ? absint( $_GET['guests'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification
 $imgs   = array_slice( cb_menu_image_urls( $menu, 'large' ), 0, 3 );
-$is_ph  = 'choice' === $menu['type'];
 ?>
 <section class="band phero has-pics"><div class="wrap ph-in">
 	<div class="ph-t">
@@ -18,7 +17,7 @@ $is_ph  = 'choice' === $menu['type'];
 	<div class="ph-pics<?php echo 1 === count( $imgs ) ? ' one' : ''; ?>" aria-hidden="true">
 		<?php
 		foreach ( array_slice( $imgs, 0, 2 ) as $i => $u ) {
-			echo cb_t_ph( $u, '', $is_ph ? 'missing' : 'studio', $i ? 'pp-sub' : 'pp-main' ); // phpcs:ignore WordPress.Security.EscapeOutput
+			echo cb_t_ph( $u, '', cb_t_menu_src( $menu, $u ), $i ? 'pp-sub' : 'pp-main' ); // phpcs:ignore WordPress.Security.EscapeOutput
 		}
 		?>
 	</div>

@@ -21,7 +21,7 @@ cb_t_phero( 'תפריטים לאירוע', 'נתאים עבורכם תפריט �
 			$img  = cb_menu_image_urls( $menu )[0];
 			?>
 			<a class="pk" href="<?php echo esc_url( $menu['url'] ); ?>">
-				<?php echo cb_t_ph( $img, $menu['title'], 'calc' === $menu['type'] ? 'studio' : 'missing' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+				<?php echo cb_t_ph( $img, $menu['title'], cb_t_menu_src( $menu, $img ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 				<div class="pk-b">
 					<span class="kick sm"><?php echo esc_html( $menu['tagline'] ); ?></span>
 					<h3><?php echo esc_html( $menu['title'] ); ?></h3>
