@@ -89,6 +89,17 @@ function cb_t_ph( $url, $alt = '', $source = 'studio', $class = '' ) {
 	return sprintf( '<div class="ph%s%s"><img src="%s" alt="%s" loading="lazy"></div>', esc_attr( $mark ), $class ? ' ' . esc_attr( $class ) : '', esc_url( $url ), esc_attr( $alt ) );
 }
 
+/**
+ * Source mark for a menu image: the placeholder is "missing"; the meat menus (choice) have no photos
+ * of their own dishes yet, so their pictures are marked as illustrations.
+ */
+function cb_t_menu_src( $menu, $url ) {
+	if ( false !== strpos( $url, 'placeholder' ) ) {
+		return 'missing';
+	}
+	return 'choice' === $menu['type'] ? 'ai' : 'studio';
+}
+
 /** Crossfading images. */
 function cb_t_rot( $urls, $class = '' ) {
 	$out = '<div class="rot' . ( $class ? ' ' . esc_attr( $class ) : '' ) . '">';
