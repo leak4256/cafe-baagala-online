@@ -31,7 +31,6 @@ cb_t_phero(
 		<li>תפריטים חלביים ובשריים עם אפשרויות טבעוניות וללא גלוטן</li>
 		<li>אפשרות להזמנת בר שתייה חמה וקרה, כלים וריהוט בהתאמה לאירוע</li>
 	</ul>
-	<p class="tend">כשרות מהודרת – בד"ץ בית יוסף</p>
 </article></section>
 <section class="band soft"><div class="wrap">
 	<?php foreach ( $trays as $t ) : $url = add_query_arg( 'cat', rawurlencode( $t[0] ), $shop ); ?>

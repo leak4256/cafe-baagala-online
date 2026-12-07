@@ -13,7 +13,7 @@ $is_ph  = 'choice' === $menu['type'];
 		<a class="crumb" href="<?php echo esc_url( get_post_type_archive_link( 'cb_menu' ) ); ?>">→ כל התפריטים</a>
 		<h1><?php echo esc_html( $menu['title'] ); ?></h1>
 		<p><?php echo esc_html( $menu['description'] ); ?></p>
-		<div class="facts"><span><?php echo esc_html( $menu['tagline'] ); ?></span><span>מינימום <?php echo esc_html( $menu['min_guests'] ); ?> אורחים</span><span>הזמנה עד <?php echo esc_html( cb_setting( 'lead_hours' ) ); ?> שעות מראש</span></div>
+		<div class="facts"><span><?php echo esc_html( $menu['tagline'] ); ?></span><span>הזמנה עד <?php echo esc_html( cb_setting( 'lead_hours' ) ); ?> שעות מראש</span></div>
 	</div>
 	<div class="ph-pics<?php echo 1 === count( $imgs ) ? ' one' : ''; ?>" aria-hidden="true">
 		<?php
