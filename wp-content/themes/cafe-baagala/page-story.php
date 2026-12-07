@@ -22,7 +22,7 @@ $pic = static function ( $file, $class = '' ) {
 		<p>קפה בעגלא מתמחה במגשי אירוח יוקרתיים ואסתטיים לאירועים וכנסים.</p>
 		<p>הכל מתחיל מבחירת חומרי גלם איכותיים והכנה מדויקת, ומסתיים בהגשה מרהיבה שמותאמת בדיוק לסגנון שלכם.</p>
 	</div>
-	<?php echo $pic( 'buffet' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+	<?php echo $pic( 'buffet', 'wide' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </div></section>
 
 <section class="band st-band"><div class="wrap st-row flip">

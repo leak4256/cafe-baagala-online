@@ -296,6 +296,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .st-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:center}
 .st-row.flip .st-txt{order:2}
 .st-row .st-ph{aspect-ratio:4/3}
+.st-row .st-ph.wide{aspect-ratio:16/9}
 .st-txt{max-width:500px}
 .st-txt h2,.st-h{font-weight:600;font-size:clamp(26px,2.6vw,34px);letter-spacing:-.01em;line-height:1.25}
 .st-txt h2{margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
