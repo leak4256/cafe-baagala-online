@@ -1,14 +1,13 @@
 <?php
 /**
  * Template Name: הסיפור שלנו
- * The business's own text, word for word, set quietly between the kitchen's photos.
+ * The business's own text, word for word, with the photos from the old site's story page.
  */
 get_header();
 
-/** <img> of a dish photo by old-site id (studio photos only are used on this page). */
-$pic = static function ( $legacy, $class = '' ) {
-	$d = cb_t_dish( $legacy );
-	return sprintf( '<figure class="st-ph%s"><img src="%s" alt="%s" loading="lazy"></figure>', $class ? ' ' . esc_attr( $class ) : '', esc_url( $d['url'] ), esc_attr( $d['name'] ) );
+/** A photo from the old site's story page (assets/img/story/). */
+$pic = static function ( $file, $class = '' ) {
+	return sprintf( '<figure class="st-ph%s"><img src="%s" alt="" loading="lazy"></figure>', $class ? ' ' . esc_attr( $class ) : '', esc_url( cb_t_img( 'story/' . $file . '.jpg' ) ) );
 };
 ?>
 <section class="band st-head"><div class="wrap">
@@ -17,17 +16,13 @@ $pic = static function ( $legacy, $class = '' ) {
 	<p class="st-lead">כשמשלבים חומרי גלם מעולים, צוות מסור ושירות מוקפד – נוצרת חוויה ששמה קפה בעגלא.</p>
 </div></section>
 
-<section class="band st-band"><div class="wrap st-hero">
-	<?php echo $pic( 27, 'st-a' ) . $pic( 105, 'st-b' ) . $pic( 0, 'st-c' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
-</div></section>
-
 <section class="band st-band"><div class="wrap st-row">
 	<div class="st-txt">
 		<h2>מגשי אירוח יוקרתיים ואסתטיים</h2>
 		<p>קפה בעגלא מתמחה במגשי אירוח יוקרתיים ואסתטיים לאירועים וכנסים.</p>
 		<p>הכל מתחיל מבחירת חומרי גלם איכותיים והכנה מדויקת, ומסתיים בהגשה מרהיבה שמותאמת בדיוק לסגנון שלכם.</p>
 	</div>
-	<?php echo $pic( 7 ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+	<?php echo $pic( 'buffet' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </div></section>
 
 <section class="band st-band"><div class="wrap st-row flip">
@@ -36,7 +31,7 @@ $pic = static function ( $legacy, $class = '' ) {
 		<p>החברה החלה את דרכה עם חזון פשוט – ליצור חוויית אירוח בלתי נשכחת.</p>
 		<p>בזכות הקפדה על כל פרט, הפכנו לשם מוכר בעולם הקייטרינג העסקי, עם לקוחות הכוללים את הארגונים המובילים בישראל, לצד אירועים פרטיים בכל רחבי הארץ – בריתות, בר/בת מצווה, חתונות ושמחות משפחתיות.</p>
 	</div>
-	<?php echo $pic( 102 ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+	<?php echo $pic( 'table' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </div></section>
 
 <section class="band st-band"><div class="wrap">
@@ -51,8 +46,8 @@ $pic = static function ( $legacy, $class = '' ) {
 
 <section class="band st-band"><div class="wrap st-gal">
 	<?php
-	foreach ( array( 54, 98, 142, 78, 6, 119, 60, 96, 134 ) as $id ) {
-		echo $pic( $id ); // phpcs:ignore WordPress.Security.EscapeOutput
+	foreach ( array( 'canapes' => 'tall', 'prep' => '', 'sandwiches' => 'tall', 'cake' => '', 'maamoul' => '', 'truffles' => '', 'rolls' => 'last' ) as $file => $class ) {
+		echo $pic( $file, $class ); // phpcs:ignore WordPress.Security.EscapeOutput
 	}
 	?>
 </div></section>
