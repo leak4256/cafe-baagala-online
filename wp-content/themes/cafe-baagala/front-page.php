@@ -13,7 +13,7 @@ $sections = array(
 ?>
 <section class="hero">
 	<div class="hero-in">
-		<img class="hero-img" src="<?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?>" srcset="<?php echo esc_url( cb_t_img( 'hero-1000.jpg' ) ); ?> 1000w, <?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?> 2001w" sizes="100vw" alt="כריכי קרואסון, פירות יער וקפה על שולחן אירוח" fetchpriority="high">
+		<img class="hero-img" src="<?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?>" srcset="<?php echo esc_url( cb_t_img( 'hero-1000.jpg' ) ); ?> 1000w, <?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?> 1536w" sizes="100vw" alt="שולחן קייטרינג באולם אירועים עם מנות של קפה בעגלא: מיני קישים, קנאפס, מאפים ממולאים, סלט ירוק, מגש פירות ופטיפורים" fetchpriority="high">
 		<div class="hero-t">
 			<span class="kick glass">כשרות מהודרת · בד״ץ בית יוסף</span>
 			<h1>קפה בעגלא</h1>
