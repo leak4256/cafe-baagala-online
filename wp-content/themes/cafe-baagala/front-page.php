@@ -13,15 +13,15 @@ $sections = array(
 ?>
 <section class="hero">
 	<div class="hero-in">
-		<img class="hero-img" src="<?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?>" srcset="<?php echo esc_url( cb_t_img( 'hero-1000.jpg' ) ); ?> 1000w, <?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?> 1536w" sizes="100vw" alt="שולחן כיבוד של קפה בעגלא באירוע במשרד מואר: מיני קישים, קנאפס, מאפים ממולאים, שוטים של סלט, מגש פירות ופטיפורים" fetchpriority="high">
+		<img class="hero-img" src="<?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?>" srcset="<?php echo esc_url( cb_t_img( 'hero-1000.jpg' ) ); ?> 1000w, <?php echo esc_url( cb_t_img( 'hero.jpg' ) ); ?> 2400w" sizes="100vw" alt="פינגר פוד של קפה בעגלא על שולחן לבן: קנאפס עם פסטו וגבינה, קנאפס סלמון ומלפפון, פחזניות סלמון ואבוקדו ומיני קישים" fetchpriority="high">
 		<div class="hero-t">
-			<span class="kick glass">כשרות מהודרת · בד״ץ בית יוסף</span>
+			<span class="kick pill">כשרות מהודרת · בד״ץ בית יוסף</span>
 			<h1>קפה בעגלא</h1>
 			<p class="hero-sub">קייטרינג ומגשי אירוח</p>
 			<p>האוכל מספר את הסיפור של האירוע</p>
 			<div class="hero-b">
 				<a class="btn" href="<?php echo esc_url( $menus ); ?>">לתפריטים לאירוע</a>
-				<a class="btn glass" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">הזמנה אונליין</a>
+				<a class="btn ghost" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">הזמנה אונליין</a>
 			</div>
 		</div>
 	</div>

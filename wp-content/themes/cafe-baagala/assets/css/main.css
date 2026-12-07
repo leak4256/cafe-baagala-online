@@ -53,8 +53,6 @@ button,input,select,textarea{font:inherit;color:inherit}
 .btn:disabled,.woocommerce button.button:disabled{opacity:.45;cursor:not-allowed}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:#fff}
-.btn.glass{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.7);color:#fff;backdrop-filter:blur(8px)}
-.btn.glass:hover{background:#fff;color:var(--ink)}
 .btn.wide{width:100%}
 .lnk{color:var(--wine);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -84,14 +82,14 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* home: full photo opening */
 .hero{padding:14px var(--gutter) 0}
-.hero-in{position:relative;max-width:1480px;margin-inline:auto;border-radius:32px;overflow:hidden;min-height:min(84vh,780px);display:grid;align-items:center;isolation:isolate;background:#2a1d17}
+.hero-in{position:relative;max-width:1480px;margin-inline:auto;border-radius:32px;overflow:hidden;min-height:min(84vh,780px);display:grid;align-items:center;isolation:isolate;background:#fff}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%;z-index:-2;animation:heroZoom 14s ease-out both}
-.hero-in::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to left,rgba(18,9,8,.82) 0%,rgba(18,9,8,.55) 38%,rgba(18,9,8,.05) 72%)}
-.hero-t{color:#fff;padding:clamp(28px,6vw,88px);max-width:700px}
-.hero-t h1{font-size:clamp(44px,6.4vw,96px);line-height:.98;text-shadow:0 2px 30px rgba(0,0,0,.25)}
-.hero-t p{font-size:clamp(18px,1.6vw,22px);margin:14px 0 32px;max-width:30em;color:rgba(255,255,255,.9)}
-.hero-t .hero-sub{font:700 clamp(24px,2.6vw,36px)/1.2 var(--display);color:#fff;margin:12px 0 0}
-.kick.glass{color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);padding:7px 16px;border-radius:999px;font-size:14px;margin-bottom:22px}
+.hero-in::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to left,rgba(255,255,255,.94) 0%,rgba(255,255,255,.82) 30%,rgba(255,255,255,0) 62%)}
+.hero-t{color:var(--ink);padding:clamp(28px,6vw,88px);max-width:700px}
+.hero-t h1{font-size:clamp(44px,6.4vw,96px);line-height:.98}
+.hero-t p{font-size:clamp(18px,1.6vw,22px);margin:14px 0 32px;max-width:30em;color:var(--mut)}
+.hero-t .hero-sub{font:700 clamp(24px,2.6vw,36px)/1.2 var(--display);color:var(--ink);margin:12px 0 0}
+.kick.pill{color:var(--wine);background:rgba(255,255,255,.75);border:1px solid var(--line);padding:7px 16px;border-radius:999px;font-size:14px;margin-bottom:22px}
 .hero-b{display:flex;gap:12px;flex-wrap:wrap}
 @keyframes heroZoom{from{transform:scale(1.08)}to{transform:none}}
 .facts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1480px;margin:14px auto 0;padding-inline:var(--gutter)}
@@ -414,7 +412,7 @@ main h1{animation:enterUp .8s cubic-bezier(.2,.7,.2,1) both}
 	:root{--r:18px}
 	.top{padding-block:10px}.top-in{gap:10px}.cartb{padding:8px 14px;font-size:15px}.logo img{height:36px}
 	.hero{padding:10px 10px 0}.hero-in{min-height:min(80vh,660px);align-items:end;border-radius:24px}.hero-img{object-position:30% 50%}
-	.hero-in::before{background:linear-gradient(to top,rgba(18,9,8,.88) 0%,rgba(18,9,8,.6) 45%,rgba(18,9,8,.05) 80%)}
+	.hero-in::before{background:linear-gradient(to top,rgba(255,255,255,.97) 0%,rgba(255,255,255,.88) 42%,rgba(255,255,255,0) 72%)}
 	.hero-t{padding:22px 20px 24px}.hero-t h1{font-size:48px}.hero-t p{font-size:17px;margin:10px 0 20px}.hero-t .hero-sub{font-size:24px}.hero-t .kick{display:none}.hero-b{flex-wrap:nowrap;gap:8px}.hero-b .btn{flex:1 1 0;padding:10px 12px;min-height:48px;font-size:16px}
 	.facts3{grid-template-columns:1fr;gap:8px;padding-inline:10px}.facts3 div{padding:14px;grid-template-columns:auto 1fr;text-align:start;gap:10px;align-items:baseline}
 	.cards,.c3,.offer,.bgrid,.cform .g2,.cb-grid3,.shop .cards{grid-template-columns:1fr}
